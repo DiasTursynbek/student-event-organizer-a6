@@ -1,5 +1,7 @@
 # Student Event Organizer
 
+Assignment #06 (Software Engineering) — Dias Tursynbek, 24B032073. Feature: "Register for an event", implemented in code (this folder) and in Appsmith (`lowcode/`, live: https://app.appsmith.com/app/student-event-organizer-a6/page1-6b091eb60bd2f1c8de87124f).
+
 Small static web app (HTML + JavaScript ES modules, no dependencies). Fictional sample data only.
 Feature: **Register for an event** (rules in `docs/CONTRACT.md`).
 

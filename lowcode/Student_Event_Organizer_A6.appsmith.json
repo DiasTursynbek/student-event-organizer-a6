@@ -1,0 +1,2738 @@
+{
+ "sourceWorkflowList": [],
+ "artifactJsonType": "APPLICATION",
+ "clientSchemaVersion": 2.0,
+ "serverSchemaVersion": 13.0,
+ "exportedApplication": {
+  "name": "Student Event Organizer A6",
+  "isPublic": true,
+  "pages": [
+   {
+    "id": "Page1",
+    "isDefault": true
+   }
+  ],
+  "publishedPages": [
+   {
+    "id": "Page1",
+    "isDefault": true
+   }
+  ],
+  "viewMode": false,
+  "appIsExample": false,
+  "unreadCommentThreads": 0.0,
+  "unpublishedApplicationDetail": {
+   "appPositioning": {
+    "type": "FIXED"
+   },
+   "navigationSetting": {},
+   "themeSetting": {
+    "sizing": 1.0,
+    "density": 1.0,
+    "appMaxWidth": "LARGE"
+   }
+  },
+  "publishedApplicationDetail": {
+   "appPositioning": {
+    "type": "FIXED"
+   },
+   "navigationSetting": {},
+   "themeSetting": {
+    "sizing": 1.0,
+    "density": 1.0,
+    "appMaxWidth": "LARGE"
+   }
+  },
+  "color": "#F1DEFF",
+  "icon": "book",
+  "slug": "student-event-organizer-a6",
+  "unpublishedCustomJSLibs": [],
+  "publishedCustomJSLibs": [],
+  "evaluationVersion": 2.0,
+  "applicationVersion": 2.0,
+  "collapseInvisibleWidgets": true,
+  "isManualUpdate": false,
+  "deleted": false
+ },
+ "datasourceList": [],
+ "customJSLibList": [],
+ "pageList": [
+  {
+   "unpublishedPage": {
+    "name": "Page1",
+    "slug": "page1",
+    "layouts": [
+     {
+      "viewMode": false,
+      "dsl": {
+       "widgetName": "MainContainer",
+       "backgroundColor": "none",
+       "rightColumn": 4896.0,
+       "snapColumns": 64.0,
+       "detachFromLayout": true,
+       "widgetId": "0",
+       "topRow": 0.0,
+       "bottomRow": 660.0,
+       "containerStyle": "none",
+       "snapRows": 124.0,
+       "parentRowSpace": 1.0,
+       "type": "CANVAS_WIDGET",
+       "canExtend": true,
+       "version": 95.0,
+       "minHeight": 1292.0,
+       "dynamicTriggerPathList": [],
+       "parentColumnSpace": 1.0,
+       "dynamicBindingPathList": [],
+       "leftColumn": 0.0,
+       "children": [
+        {
+         "needsErrorInfo": false,
+         "mobileBottomRow": 33.0,
+         "widgetName": "TitleText",
+         "topRow": 0.0,
+         "bottomRow": 6.0,
+         "parentRowSpace": 10.0,
+         "type": "TEXT_WIDGET",
+         "mobileRightColumn": 34.0,
+         "animateLoading": true,
+         "overflow": "NONE",
+         "fontFamily": "{{appsmith.theme.fontFamily.appFont}}",
+         "parentColumnSpace": 9.3125,
+         "leftColumn": 0.0,
+         "dynamicBindingPathList": [
+          {
+           "key": "truncateButtonColor"
+          },
+          {
+           "key": "fontFamily"
+          },
+          {
+           "key": "borderRadius"
+          }
+         ],
+         "shouldTruncate": false,
+         "truncateButtonColor": "{{appsmith.theme.colors.primaryColor}}",
+         "text": "Student Event Organizer — Register for an event (low-code: Appsmith)",
+         "key": "6lo7p80tmm",
+         "rightColumn": 64.0,
+         "textAlign": "LEFT",
+         "dynamicHeight": "AUTO_HEIGHT",
+         "widgetId": "08o8pdufl2",
+         "minWidth": 450.0,
+         "isVisible": true,
+         "fontStyle": "BOLD",
+         "textColor": "#231F20",
+         "version": 1.0,
+         "parentId": "0",
+         "renderMode": "CANVAS",
+         "isLoading": false,
+         "mobileTopRow": 29.0,
+         "responsiveBehavior": "fill",
+         "originalTopRow": 0.0,
+         "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+         "mobileLeftColumn": 18.0,
+         "maxDynamicHeight": 9000.0,
+         "originalBottomRow": 5.0,
+         "fontSize": "1.25rem",
+         "minDynamicHeight": 4.0
+        },
+        {
+         "needsErrorInfo": false,
+         "boxShadow": "none",
+         "mobileBottomRow": 34.0,
+         "widgetName": "StudentIdInput",
+         "topRow": 7.0,
+         "bottomRow": 14.0,
+         "parentRowSpace": 10.0,
+         "labelWidth": 5.0,
+         "autoFocus": false,
+         "type": "INPUT_WIDGET_V2",
+         "mobileRightColumn": 34.0,
+         "animateLoading": true,
+         "parentColumnSpace": 9.3125,
+         "resetOnSubmit": true,
+         "leftColumn": 0.0,
+         "dynamicBindingPathList": [
+          {
+           "key": "accentColor"
+          },
+          {
+           "key": "borderRadius"
+          }
+         ],
+         "labelPosition": "Top",
+         "labelStyle": "",
+         "inputType": "TEXT",
+         "isDisabled": false,
+         "key": "kta3we09mj",
+         "labelTextSize": "0.875rem",
+         "isRequired": false,
+         "rightColumn": 21.0,
+         "dynamicHeight": "FIXED",
+         "widgetId": "w7n6r34x52",
+         "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+         "showStepArrows": false,
+         "minWidth": 450.0,
+         "isVisible": true,
+         "label": "Student ID (e.g. 24B031234)",
+         "version": 2.0,
+         "parentId": "0",
+         "labelAlignment": "left",
+         "renderMode": "CANVAS",
+         "isLoading": false,
+         "mobileTopRow": 27.0,
+         "responsiveBehavior": "fill",
+         "originalTopRow": 6.0,
+         "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+         "mobileLeftColumn": 14.0,
+         "maxDynamicHeight": 9000.0,
+         "originalBottomRow": 13.0,
+         "iconAlign": "left",
+         "defaultText": "",
+         "minDynamicHeight": 4.0
+        },
+        {
+         "needsErrorInfo": false,
+         "boxShadow": "none",
+         "mobileBottomRow": 34.0,
+         "widgetName": "NameInput",
+         "topRow": 7.0,
+         "bottomRow": 14.0,
+         "parentRowSpace": 10.0,
+         "labelWidth": 5.0,
+         "autoFocus": false,
+         "type": "INPUT_WIDGET_V2",
+         "mobileRightColumn": 34.0,
+         "animateLoading": true,
+         "parentColumnSpace": 9.3125,
+         "resetOnSubmit": true,
+         "leftColumn": 21.0,
+         "dynamicBindingPathList": [
+          {
+           "key": "accentColor"
+          },
+          {
+           "key": "borderRadius"
+          }
+         ],
+         "labelPosition": "Top",
+         "labelStyle": "",
+         "inputType": "TEXT",
+         "isDisabled": false,
+         "key": "kta3we09mj",
+         "labelTextSize": "0.875rem",
+         "isRequired": false,
+         "rightColumn": 42.0,
+         "dynamicHeight": "FIXED",
+         "widgetId": "owr100c4sw",
+         "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+         "showStepArrows": false,
+         "minWidth": 450.0,
+         "isVisible": true,
+         "label": "Full name",
+         "version": 2.0,
+         "parentId": "0",
+         "labelAlignment": "left",
+         "renderMode": "CANVAS",
+         "isLoading": false,
+         "mobileTopRow": 27.0,
+         "responsiveBehavior": "fill",
+         "originalTopRow": 6.0,
+         "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+         "mobileLeftColumn": 14.0,
+         "maxDynamicHeight": 9000.0,
+         "originalBottomRow": 13.0,
+         "iconAlign": "left",
+         "defaultText": "",
+         "minDynamicHeight": 4.0
+        },
+        {
+         "needsErrorInfo": false,
+         "boxShadow": "none",
+         "mobileBottomRow": 34.0,
+         "widgetName": "EventSelect",
+         "isFilterable": true,
+         "dynamicPropertyPathList": [
+          {
+           "key": "sourceData"
+          }
+         ],
+         "labelText": "Event",
+         "topRow": 7.0,
+         "bottomRow": 14.0,
+         "parentRowSpace": 10.0,
+         "labelWidth": 5.0,
+         "type": "SELECT_WIDGET",
+         "serverSideFiltering": false,
+         "mobileRightColumn": 34.0,
+         "defaultOptionValue": "E1",
+         "animateLoading": true,
+         "parentColumnSpace": 9.3125,
+         "leftColumn": 42.0,
+         "dynamicBindingPathList": [
+          {
+           "key": "accentColor"
+          },
+          {
+           "key": "borderRadius"
+          }
+         ],
+         "labelPosition": "Top",
+         "placeholderText": "Select option",
+         "isDisabled": false,
+         "sourceData": "[\n  {\n    \"name\": \"E1 · AI Club Workshop\",\n    \"code\": \"E1\"\n  },\n  {\n    \"name\": \"E2 · Career Fair Prep\",\n    \"code\": \"E2\"\n  },\n  {\n    \"name\": \"E3 · Hackathon Briefing\",\n    \"code\": \"E3\"\n  }\n]",
+         "key": "ki19i39xzd",
+         "labelTextSize": "0.875rem",
+         "isRequired": false,
+         "rightColumn": 64.0,
+         "dynamicHeight": "FIXED",
+         "widgetId": "v4xp07j1bq",
+         "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+         "optionValue": "code",
+         "minWidth": 450.0,
+         "isVisible": true,
+         "label": "Event",
+         "version": 1.0,
+         "parentId": "0",
+         "labelAlignment": "left",
+         "renderMode": "CANVAS",
+         "isLoading": false,
+         "mobileTopRow": 27.0,
+         "optionLabel": "name",
+         "responsiveBehavior": "fill",
+         "originalTopRow": 6.0,
+         "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+         "mobileLeftColumn": 14.0,
+         "maxDynamicHeight": 9000.0,
+         "originalBottomRow": 13.0,
+         "minDynamicHeight": 4.0
+        },
+        {
+         "resetFormOnClick": false,
+         "needsErrorInfo": false,
+         "boxShadow": "none",
+         "mobileBottomRow": 31.0,
+         "widgetName": "RegisterButton",
+         "onClick": "{{Registrar.register()}}",
+         "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
+         "topRow": 17.0,
+         "bottomRow": 21.0,
+         "parentRowSpace": 10.0,
+         "type": "BUTTON_WIDGET",
+         "mobileRightColumn": 34.0,
+         "animateLoading": true,
+         "parentColumnSpace": 9.3125,
+         "dynamicTriggerPathList": [
+          {
+           "key": "onClick"
+          }
+         ],
+         "leftColumn": 21.0,
+         "dynamicBindingPathList": [
+          {
+           "key": "buttonColor"
+          },
+          {
+           "key": "borderRadius"
+          }
+         ],
+         "text": "Register",
+         "isDisabled": false,
+         "key": "ll7rqlhih3",
+         "rightColumn": 42.0,
+         "isDefaultClickDisabled": true,
+         "widgetId": "02lv8rsj1r",
+         "minWidth": 120.0,
+         "isVisible": true,
+         "recaptchaType": "V3",
+         "version": 1.0,
+         "parentId": "0",
+         "renderMode": "CANVAS",
+         "isLoading": false,
+         "mobileTopRow": 27.0,
+         "responsiveBehavior": "hug",
+         "originalTopRow": 16.0,
+         "disabledWhenInvalid": false,
+         "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+         "mobileLeftColumn": 18.0,
+         "originalBottomRow": 20.0,
+         "buttonVariant": "PRIMARY",
+         "placement": "CENTER"
+        },
+        {
+         "resetFormOnClick": false,
+         "needsErrorInfo": false,
+         "boxShadow": "none",
+         "mobileBottomRow": 31.0,
+         "widgetName": "ResetButton",
+         "onClick": "{{Registrar.reset()}}",
+         "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
+         "topRow": 17.0,
+         "bottomRow": 21.0,
+         "parentRowSpace": 10.0,
+         "type": "BUTTON_WIDGET",
+         "mobileRightColumn": 34.0,
+         "animateLoading": true,
+         "parentColumnSpace": 9.3125,
+         "dynamicTriggerPathList": [
+          {
+           "key": "onClick"
+          }
+         ],
+         "leftColumn": 42.0,
+         "dynamicBindingPathList": [
+          {
+           "key": "buttonColor"
+          },
+          {
+           "key": "borderRadius"
+          }
+         ],
+         "text": "Reset sample data",
+         "isDisabled": false,
+         "key": "ll7rqlhih3",
+         "rightColumn": 64.0,
+         "isDefaultClickDisabled": true,
+         "widgetId": "duokbo5ciz",
+         "minWidth": 120.0,
+         "isVisible": true,
+         "recaptchaType": "V3",
+         "version": 1.0,
+         "parentId": "0",
+         "renderMode": "CANVAS",
+         "isLoading": false,
+         "mobileTopRow": 27.0,
+         "responsiveBehavior": "hug",
+         "originalTopRow": 16.0,
+         "disabledWhenInvalid": false,
+         "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+         "mobileLeftColumn": 18.0,
+         "originalBottomRow": 20.0,
+         "buttonVariant": "SECONDARY",
+         "placement": "CENTER"
+        },
+        {
+         "needsErrorInfo": false,
+         "mobileBottomRow": 31.0,
+         "widgetName": "ResultText",
+         "topRow": 23.0,
+         "bottomRow": 27.0,
+         "parentRowSpace": 10.0,
+         "type": "TEXT_WIDGET",
+         "mobileRightColumn": 34.0,
+         "animateLoading": true,
+         "overflow": "NONE",
+         "fontFamily": "{{appsmith.theme.fontFamily.appFont}}",
+         "parentColumnSpace": 9.3125,
+         "leftColumn": 0.0,
+         "dynamicBindingPathList": [
+          {
+           "key": "truncateButtonColor"
+          },
+          {
+           "key": "fontFamily"
+          },
+          {
+           "key": "borderRadius"
+          },
+          {
+           "key": "text"
+          }
+         ],
+         "shouldTruncate": false,
+         "truncateButtonColor": "{{appsmith.theme.colors.primaryColor}}",
+         "text": "{{ appsmith.store.a6_result ? [appsmith.store.a6_result.status, appsmith.store.a6_result.reasonCode, appsmith.store.a6_result.message, (appsmith.store.a6_result.seatsLeft === null || appsmith.store.a6_result.seatsLeft === undefined) ? '' : 'Seats left: ' + appsmith.store.a6_result.seatsLeft].filter(Boolean).join(' — ') : 'Fill in the form and press Register.' }}",
+         "key": "6lo7p80tmm",
+         "rightColumn": 64.0,
+         "textAlign": "LEFT",
+         "dynamicHeight": "AUTO_HEIGHT",
+         "widgetId": "psh0xhzugm",
+         "minWidth": 450.0,
+         "isVisible": true,
+         "fontStyle": "BOLD",
+         "textColor": "#231F20",
+         "version": 1.0,
+         "parentId": "0",
+         "renderMode": "CANVAS",
+         "isLoading": false,
+         "mobileTopRow": 27.0,
+         "responsiveBehavior": "fill",
+         "originalTopRow": 22.0,
+         "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+         "mobileLeftColumn": 18.0,
+         "maxDynamicHeight": 9000.0,
+         "originalBottomRow": 29.0,
+         "fontSize": "1rem",
+         "minDynamicHeight": 4.0
+        },
+        {
+         "boxShadow": "{{appsmith.theme.boxShadow.appBoxShadow}}",
+         "borderColor": "#E0DEDE",
+         "isVisibleDownload": true,
+         "topRow": 30.0,
+         "isSortable": true,
+         "type": "TABLE_WIDGET_V2",
+         "inlineEditingSaveOption": "ROW_LEVEL",
+         "animateLoading": true,
+         "dynamicBindingPathList": [
+          {
+           "key": "accentColor"
+          },
+          {
+           "key": "borderRadius"
+          },
+          {
+           "key": "boxShadow"
+          },
+          {
+           "key": "tableData"
+          },
+          {
+           "key": "primaryColumns.event.computedValue"
+          },
+          {
+           "key": "primaryColumns.deadline.computedValue"
+          },
+          {
+           "key": "primaryColumns.seats_left.computedValue"
+          }
+         ],
+         "leftColumn": 0.0,
+         "delimiter": ",",
+         "customIsLoadingValue": "",
+         "defaultSelectedRowIndex": 0.0,
+         "flexVerticalAlignment": "start",
+         "cachedTableData": {},
+         "dynamicHeight": "FIXED",
+         "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+         "isVisibleFilters": false,
+         "isVisible": true,
+         "enableClientSideSearch": true,
+         "version": 2.0,
+         "totalRecordsCount": 0.0,
+         "isLoading": false,
+         "childStylesheet": {
+          "button": {
+           "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
+           "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+           "boxShadow": "none"
+          },
+          "menuButton": {
+           "menuColor": "{{appsmith.theme.colors.primaryColor}}",
+           "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+           "boxShadow": "none"
+          },
+          "iconButton": {
+           "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
+           "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+           "boxShadow": "none"
+          },
+          "editActions": {
+           "saveButtonColor": "{{appsmith.theme.colors.primaryColor}}",
+           "saveBorderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+           "discardButtonColor": "{{appsmith.theme.colors.primaryColor}}",
+           "discardBorderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}"
+          }
+         },
+         "customIsLoading": false,
+         "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+         "columnUpdatedAt": 1795760026589.0,
+         "originalBottomRow": 46.0,
+         "defaultSelectedRowIndices": [
+          0.0
+         ],
+         "needsErrorInfo": false,
+         "mobileBottomRow": 55.0,
+         "widgetName": "EventsTable",
+         "defaultPageSize": 0.0,
+         "columnOrder": [
+          "event",
+          "deadline",
+          "seats_left"
+         ],
+         "dynamicPropertyPathList": [],
+         "bottomRow": 54.0,
+         "columnWidthMap": {},
+         "parentRowSpace": 10.0,
+         "mobileRightColumn": 34.0,
+         "parentColumnSpace": 9.3125,
+         "dynamicTriggerPathList": [],
+         "borderWidth": "1",
+         "primaryColumns": {
+          "event": {
+           "allowCellWrapping": false,
+           "allowHeaderWrapping": false,
+           "allowSameOptionsInNewRow": true,
+           "index": 0.0,
+           "width": 150.0,
+           "originalId": "event",
+           "id": "event",
+           "alias": "event",
+           "horizontalAlignment": "LEFT",
+           "verticalAlignment": "CENTER",
+           "columnType": "text",
+           "textColor": "",
+           "textSize": "0.875rem",
+           "fontStyle": "",
+           "enableFilter": true,
+           "enableSort": true,
+           "isVisible": true,
+           "isDisabled": false,
+           "isCellEditable": false,
+           "isEditable": false,
+           "isCellVisible": true,
+           "isDerived": false,
+           "label": "event",
+           "isSaveVisible": true,
+           "isDiscardVisible": true,
+           "computedValue": "{{(() => { const tableData = EventsTable.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"event\"])) : event })()}}",
+           "sticky": "",
+           "validation": {},
+           "currencyCode": "USD",
+           "decimals": 0.0,
+           "thousandSeparator": true,
+           "notation": "standard",
+           "cellBackground": ""
+          },
+          "deadline": {
+           "allowCellWrapping": false,
+           "allowHeaderWrapping": false,
+           "allowSameOptionsInNewRow": true,
+           "index": 1.0,
+           "width": 150.0,
+           "originalId": "deadline",
+           "id": "deadline",
+           "alias": "deadline",
+           "horizontalAlignment": "LEFT",
+           "verticalAlignment": "CENTER",
+           "columnType": "text",
+           "textColor": "",
+           "textSize": "0.875rem",
+           "fontStyle": "",
+           "enableFilter": true,
+           "enableSort": true,
+           "isVisible": true,
+           "isDisabled": false,
+           "isCellEditable": false,
+           "isEditable": false,
+           "isCellVisible": true,
+           "isDerived": false,
+           "label": "deadline",
+           "isSaveVisible": true,
+           "isDiscardVisible": true,
+           "computedValue": "{{(() => { const tableData = EventsTable.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"deadline\"])) : deadline })()}}",
+           "sticky": "",
+           "validation": {},
+           "currencyCode": "USD",
+           "decimals": 0.0,
+           "thousandSeparator": true,
+           "notation": "standard",
+           "cellBackground": ""
+          },
+          "seats_left": {
+           "allowCellWrapping": false,
+           "allowHeaderWrapping": false,
+           "allowSameOptionsInNewRow": true,
+           "index": 2.0,
+           "width": 150.0,
+           "originalId": "seats_left",
+           "id": "seats_left",
+           "alias": "seats_left",
+           "horizontalAlignment": "LEFT",
+           "verticalAlignment": "CENTER",
+           "columnType": "text",
+           "textColor": "",
+           "textSize": "0.875rem",
+           "fontStyle": "",
+           "enableFilter": true,
+           "enableSort": true,
+           "isVisible": true,
+           "isDisabled": false,
+           "isCellEditable": false,
+           "isEditable": false,
+           "isCellVisible": true,
+           "isDerived": false,
+           "label": "seats_left",
+           "isSaveVisible": true,
+           "isDiscardVisible": true,
+           "computedValue": "{{(() => { const tableData = EventsTable.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"seats_left\"])) : seats_left })()}}",
+           "sticky": "",
+           "validation": {},
+           "currencyCode": "USD",
+           "decimals": 0.0,
+           "thousandSeparator": true,
+           "notation": "standard",
+           "cellBackground": ""
+          }
+         },
+         "key": "7yv3l8r7tg",
+         "canFreezeColumn": true,
+         "endOfData": false,
+         "rightColumn": 64.0,
+         "textSize": "0.875rem",
+         "widgetId": "4euomnkmyc",
+         "minWidth": 450.0,
+         "tableData": "{{ (appsmith.store.a6_events || Registrar.sample).map(e => ({ event: e.id + ' · ' + e.title, deadline: e.deadline, seats_left: (e.capacity - e.registrations.length) + ' of ' + e.capacity })) }}",
+         "label": "Data",
+         "searchKey": "",
+         "parentId": "0",
+         "renderMode": "CANVAS",
+         "mobileTopRow": 27.0,
+         "horizontalAlignment": "LEFT",
+         "isVisibleSearch": true,
+         "autoHeightRowCount": 10.0,
+         "responsiveBehavior": "fill",
+         "originalTopRow": 30.0,
+         "mobileLeftColumn": 0.0,
+         "isVisiblePagination": true,
+         "maxDynamicHeight": 9000.0,
+         "minDynamicHeight": 4.0,
+         "verticalAlignment": "CENTER"
+        },
+        {
+         "boxShadow": "{{appsmith.theme.boxShadow.appBoxShadow}}",
+         "borderColor": "#E0DEDE",
+         "isVisibleDownload": true,
+         "topRow": 55.0,
+         "isSortable": true,
+         "type": "TABLE_WIDGET_V2",
+         "inlineEditingSaveOption": "ROW_LEVEL",
+         "animateLoading": true,
+         "dynamicBindingPathList": [
+          {
+           "key": "accentColor"
+          },
+          {
+           "key": "borderRadius"
+          },
+          {
+           "key": "boxShadow"
+          },
+          {
+           "key": "tableData"
+          },
+          {
+           "key": "primaryColumns.event.computedValue"
+          },
+          {
+           "key": "primaryColumns.student_id.computedValue"
+          },
+          {
+           "key": "primaryColumns.full_name.computedValue"
+          }
+         ],
+         "leftColumn": 0.0,
+         "delimiter": ",",
+         "customIsLoadingValue": "",
+         "defaultSelectedRowIndex": 0.0,
+         "flexVerticalAlignment": "start",
+         "cachedTableData": {},
+         "dynamicHeight": "FIXED",
+         "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+         "isVisibleFilters": false,
+         "isVisible": true,
+         "enableClientSideSearch": true,
+         "version": 2.0,
+         "totalRecordsCount": 0.0,
+         "isLoading": false,
+         "childStylesheet": {
+          "button": {
+           "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
+           "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+           "boxShadow": "none"
+          },
+          "menuButton": {
+           "menuColor": "{{appsmith.theme.colors.primaryColor}}",
+           "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+           "boxShadow": "none"
+          },
+          "iconButton": {
+           "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
+           "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+           "boxShadow": "none"
+          },
+          "editActions": {
+           "saveButtonColor": "{{appsmith.theme.colors.primaryColor}}",
+           "saveBorderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+           "discardButtonColor": "{{appsmith.theme.colors.primaryColor}}",
+           "discardBorderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}"
+          }
+         },
+         "customIsLoading": false,
+         "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+         "columnUpdatedAt": 1795760026807.0,
+         "originalBottomRow": 68.0,
+         "defaultSelectedRowIndices": [
+          0.0
+         ],
+         "needsErrorInfo": false,
+         "mobileBottomRow": 55.0,
+         "widgetName": "RegistrationsTable",
+         "defaultPageSize": 0.0,
+         "columnOrder": [
+          "event",
+          "student_id",
+          "full_name"
+         ],
+         "dynamicPropertyPathList": [],
+         "bottomRow": 80.0,
+         "columnWidthMap": {},
+         "parentRowSpace": 10.0,
+         "mobileRightColumn": 34.0,
+         "parentColumnSpace": 9.3125,
+         "dynamicTriggerPathList": [],
+         "borderWidth": "1",
+         "primaryColumns": {
+          "event": {
+           "allowCellWrapping": false,
+           "allowHeaderWrapping": false,
+           "allowSameOptionsInNewRow": true,
+           "index": 0.0,
+           "width": 150.0,
+           "originalId": "event",
+           "id": "event",
+           "alias": "event",
+           "horizontalAlignment": "LEFT",
+           "verticalAlignment": "CENTER",
+           "columnType": "text",
+           "textColor": "",
+           "textSize": "0.875rem",
+           "fontStyle": "",
+           "enableFilter": true,
+           "enableSort": true,
+           "isVisible": true,
+           "isDisabled": false,
+           "isCellEditable": false,
+           "isEditable": false,
+           "isCellVisible": true,
+           "isDerived": false,
+           "label": "event",
+           "isSaveVisible": true,
+           "isDiscardVisible": true,
+           "computedValue": "{{(() => { const tableData = RegistrationsTable.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"event\"])) : event })()}}",
+           "sticky": "",
+           "validation": {},
+           "currencyCode": "USD",
+           "decimals": 0.0,
+           "thousandSeparator": true,
+           "notation": "standard",
+           "cellBackground": ""
+          },
+          "student_id": {
+           "allowCellWrapping": false,
+           "allowHeaderWrapping": false,
+           "allowSameOptionsInNewRow": true,
+           "index": 1.0,
+           "width": 150.0,
+           "originalId": "student_id",
+           "id": "student_id",
+           "alias": "student_id",
+           "horizontalAlignment": "LEFT",
+           "verticalAlignment": "CENTER",
+           "columnType": "text",
+           "textColor": "",
+           "textSize": "0.875rem",
+           "fontStyle": "",
+           "enableFilter": true,
+           "enableSort": true,
+           "isVisible": true,
+           "isDisabled": false,
+           "isCellEditable": false,
+           "isEditable": false,
+           "isCellVisible": true,
+           "isDerived": false,
+           "label": "student_id",
+           "isSaveVisible": true,
+           "isDiscardVisible": true,
+           "computedValue": "{{(() => { const tableData = RegistrationsTable.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"student_id\"])) : student_id })()}}",
+           "sticky": "",
+           "validation": {},
+           "currencyCode": "USD",
+           "decimals": 0.0,
+           "thousandSeparator": true,
+           "notation": "standard",
+           "cellBackground": ""
+          },
+          "full_name": {
+           "allowCellWrapping": false,
+           "allowHeaderWrapping": false,
+           "allowSameOptionsInNewRow": true,
+           "index": 2.0,
+           "width": 150.0,
+           "originalId": "full_name",
+           "id": "full_name",
+           "alias": "full_name",
+           "horizontalAlignment": "LEFT",
+           "verticalAlignment": "CENTER",
+           "columnType": "text",
+           "textColor": "",
+           "textSize": "0.875rem",
+           "fontStyle": "",
+           "enableFilter": true,
+           "enableSort": true,
+           "isVisible": true,
+           "isDisabled": false,
+           "isCellEditable": false,
+           "isEditable": false,
+           "isCellVisible": true,
+           "isDerived": false,
+           "label": "full_name",
+           "isSaveVisible": true,
+           "isDiscardVisible": true,
+           "computedValue": "{{(() => { const tableData = RegistrationsTable.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"full_name\"])) : full_name })()}}",
+           "sticky": "",
+           "validation": {},
+           "currencyCode": "USD",
+           "decimals": 0.0,
+           "thousandSeparator": true,
+           "notation": "standard",
+           "cellBackground": ""
+          }
+         },
+         "key": "7yv3l8r7tg",
+         "canFreezeColumn": true,
+         "endOfData": false,
+         "rightColumn": 64.0,
+         "textSize": "0.875rem",
+         "widgetId": "uca275mlqh",
+         "minWidth": 450.0,
+         "tableData": "{{ (appsmith.store.a6_events || Registrar.sample).flatMap(e => e.registrations.map(r => ({ event: e.id, student_id: r.studentId, full_name: r.fullName }))) }}",
+         "label": "Data",
+         "searchKey": "",
+         "parentId": "0",
+         "renderMode": "CANVAS",
+         "mobileTopRow": 27.0,
+         "horizontalAlignment": "LEFT",
+         "isVisibleSearch": true,
+         "autoHeightRowCount": 10.0,
+         "responsiveBehavior": "fill",
+         "originalTopRow": 47.0,
+         "mobileLeftColumn": 0.0,
+         "isVisiblePagination": true,
+         "maxDynamicHeight": 9000.0,
+         "minDynamicHeight": 4.0,
+         "verticalAlignment": "CENTER"
+        },
+        {
+         "needsErrorInfo": false,
+         "boxShadow": "none",
+         "mobileBottomRow": 34.0,
+         "widgetName": "NowInput",
+         "topRow": 15.0,
+         "bottomRow": 22.0,
+         "parentRowSpace": 10.0,
+         "labelWidth": 5.0,
+         "autoFocus": false,
+         "type": "INPUT_WIDGET_V2",
+         "mobileRightColumn": 34.0,
+         "animateLoading": true,
+         "parentColumnSpace": 9.3125,
+         "resetOnSubmit": true,
+         "leftColumn": 0.0,
+         "dynamicBindingPathList": [
+          {
+           "key": "accentColor"
+          },
+          {
+           "key": "borderRadius"
+          }
+         ],
+         "labelPosition": "Top",
+         "labelStyle": "",
+         "inputType": "TEXT",
+         "isDisabled": false,
+         "key": "kta3we09mj",
+         "labelTextSize": "0.875rem",
+         "isRequired": false,
+         "rightColumn": 21.0,
+         "dynamicHeight": "FIXED",
+         "widgetId": "a6wat2e5nn",
+         "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+         "showStepArrows": false,
+         "minWidth": 450.0,
+         "isVisible": true,
+         "label": "Now (YYYY-MM-DD HH:MM)",
+         "version": 2.0,
+         "parentId": "0",
+         "labelAlignment": "left",
+         "renderMode": "CANVAS",
+         "isLoading": false,
+         "mobileTopRow": 27.0,
+         "responsiveBehavior": "fill",
+         "originalTopRow": 14.0,
+         "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+         "mobileLeftColumn": 14.0,
+         "maxDynamicHeight": 9000.0,
+         "originalBottomRow": 21.0,
+         "iconAlign": "left",
+         "defaultText": "2026-11-27 11:00",
+         "minDynamicHeight": 4.0
+        }
+       ]
+      },
+      "layoutOnLoadActions": [],
+      "layoutOnLoadActionErrors": [],
+      "validOnPageLoadActions": true,
+      "id": "Page1",
+      "deleted": false,
+      "policies": [],
+      "userPermissions": []
+     }
+    ],
+    "userPermissions": [],
+    "policyMap": {}
+   },
+   "publishedPage": {
+    "name": "Page1",
+    "slug": "page1",
+    "layouts": [
+     {
+      "viewMode": false,
+      "dsl": {
+       "widgetName": "MainContainer",
+       "backgroundColor": "none",
+       "rightColumn": 4896.0,
+       "snapColumns": 64.0,
+       "detachFromLayout": true,
+       "widgetId": "0",
+       "topRow": 0.0,
+       "bottomRow": 660.0,
+       "containerStyle": "none",
+       "snapRows": 124.0,
+       "parentRowSpace": 1.0,
+       "type": "CANVAS_WIDGET",
+       "canExtend": true,
+       "version": 95.0,
+       "minHeight": 1292.0,
+       "dynamicTriggerPathList": [],
+       "parentColumnSpace": 1.0,
+       "dynamicBindingPathList": [],
+       "leftColumn": 0.0,
+       "children": [
+        {
+         "needsErrorInfo": false,
+         "mobileBottomRow": 33.0,
+         "widgetName": "TitleText",
+         "topRow": 0.0,
+         "bottomRow": 6.0,
+         "parentRowSpace": 10.0,
+         "type": "TEXT_WIDGET",
+         "mobileRightColumn": 34.0,
+         "animateLoading": true,
+         "overflow": "NONE",
+         "fontFamily": "{{appsmith.theme.fontFamily.appFont}}",
+         "parentColumnSpace": 9.3125,
+         "leftColumn": 0.0,
+         "dynamicBindingPathList": [
+          {
+           "key": "truncateButtonColor"
+          },
+          {
+           "key": "fontFamily"
+          },
+          {
+           "key": "borderRadius"
+          }
+         ],
+         "shouldTruncate": false,
+         "truncateButtonColor": "{{appsmith.theme.colors.primaryColor}}",
+         "text": "Student Event Organizer — Register for an event (low-code: Appsmith)",
+         "key": "6lo7p80tmm",
+         "rightColumn": 64.0,
+         "textAlign": "LEFT",
+         "dynamicHeight": "AUTO_HEIGHT",
+         "widgetId": "08o8pdufl2",
+         "minWidth": 450.0,
+         "isVisible": true,
+         "fontStyle": "BOLD",
+         "textColor": "#231F20",
+         "version": 1.0,
+         "parentId": "0",
+         "renderMode": "CANVAS",
+         "isLoading": false,
+         "mobileTopRow": 29.0,
+         "responsiveBehavior": "fill",
+         "originalTopRow": 0.0,
+         "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+         "mobileLeftColumn": 18.0,
+         "maxDynamicHeight": 9000.0,
+         "originalBottomRow": 5.0,
+         "fontSize": "1.25rem",
+         "minDynamicHeight": 4.0
+        },
+        {
+         "needsErrorInfo": false,
+         "boxShadow": "none",
+         "mobileBottomRow": 34.0,
+         "widgetName": "StudentIdInput",
+         "topRow": 7.0,
+         "bottomRow": 14.0,
+         "parentRowSpace": 10.0,
+         "labelWidth": 5.0,
+         "autoFocus": false,
+         "type": "INPUT_WIDGET_V2",
+         "mobileRightColumn": 34.0,
+         "animateLoading": true,
+         "parentColumnSpace": 9.3125,
+         "resetOnSubmit": true,
+         "leftColumn": 0.0,
+         "dynamicBindingPathList": [
+          {
+           "key": "accentColor"
+          },
+          {
+           "key": "borderRadius"
+          }
+         ],
+         "labelPosition": "Top",
+         "labelStyle": "",
+         "inputType": "TEXT",
+         "isDisabled": false,
+         "key": "kta3we09mj",
+         "labelTextSize": "0.875rem",
+         "isRequired": false,
+         "rightColumn": 21.0,
+         "dynamicHeight": "FIXED",
+         "widgetId": "w7n6r34x52",
+         "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+         "showStepArrows": false,
+         "minWidth": 450.0,
+         "isVisible": true,
+         "label": "Student ID (e.g. 24B031234)",
+         "version": 2.0,
+         "parentId": "0",
+         "labelAlignment": "left",
+         "renderMode": "CANVAS",
+         "isLoading": false,
+         "mobileTopRow": 27.0,
+         "responsiveBehavior": "fill",
+         "originalTopRow": 6.0,
+         "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+         "mobileLeftColumn": 14.0,
+         "maxDynamicHeight": 9000.0,
+         "originalBottomRow": 13.0,
+         "iconAlign": "left",
+         "defaultText": "",
+         "minDynamicHeight": 4.0
+        },
+        {
+         "needsErrorInfo": false,
+         "boxShadow": "none",
+         "mobileBottomRow": 34.0,
+         "widgetName": "NameInput",
+         "topRow": 7.0,
+         "bottomRow": 14.0,
+         "parentRowSpace": 10.0,
+         "labelWidth": 5.0,
+         "autoFocus": false,
+         "type": "INPUT_WIDGET_V2",
+         "mobileRightColumn": 34.0,
+         "animateLoading": true,
+         "parentColumnSpace": 9.3125,
+         "resetOnSubmit": true,
+         "leftColumn": 21.0,
+         "dynamicBindingPathList": [
+          {
+           "key": "accentColor"
+          },
+          {
+           "key": "borderRadius"
+          }
+         ],
+         "labelPosition": "Top",
+         "labelStyle": "",
+         "inputType": "TEXT",
+         "isDisabled": false,
+         "key": "kta3we09mj",
+         "labelTextSize": "0.875rem",
+         "isRequired": false,
+         "rightColumn": 42.0,
+         "dynamicHeight": "FIXED",
+         "widgetId": "owr100c4sw",
+         "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+         "showStepArrows": false,
+         "minWidth": 450.0,
+         "isVisible": true,
+         "label": "Full name",
+         "version": 2.0,
+         "parentId": "0",
+         "labelAlignment": "left",
+         "renderMode": "CANVAS",
+         "isLoading": false,
+         "mobileTopRow": 27.0,
+         "responsiveBehavior": "fill",
+         "originalTopRow": 6.0,
+         "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+         "mobileLeftColumn": 14.0,
+         "maxDynamicHeight": 9000.0,
+         "originalBottomRow": 13.0,
+         "iconAlign": "left",
+         "defaultText": "",
+         "minDynamicHeight": 4.0
+        },
+        {
+         "needsErrorInfo": false,
+         "boxShadow": "none",
+         "mobileBottomRow": 34.0,
+         "widgetName": "EventSelect",
+         "isFilterable": true,
+         "dynamicPropertyPathList": [
+          {
+           "key": "sourceData"
+          }
+         ],
+         "labelText": "Event",
+         "topRow": 7.0,
+         "bottomRow": 14.0,
+         "parentRowSpace": 10.0,
+         "labelWidth": 5.0,
+         "type": "SELECT_WIDGET",
+         "serverSideFiltering": false,
+         "mobileRightColumn": 34.0,
+         "defaultOptionValue": "E1",
+         "animateLoading": true,
+         "parentColumnSpace": 9.3125,
+         "leftColumn": 42.0,
+         "dynamicBindingPathList": [
+          {
+           "key": "accentColor"
+          },
+          {
+           "key": "borderRadius"
+          }
+         ],
+         "labelPosition": "Top",
+         "placeholderText": "Select option",
+         "isDisabled": false,
+         "sourceData": "[\n  {\n    \"name\": \"E1 · AI Club Workshop\",\n    \"code\": \"E1\"\n  },\n  {\n    \"name\": \"E2 · Career Fair Prep\",\n    \"code\": \"E2\"\n  },\n  {\n    \"name\": \"E3 · Hackathon Briefing\",\n    \"code\": \"E3\"\n  }\n]",
+         "key": "ki19i39xzd",
+         "labelTextSize": "0.875rem",
+         "isRequired": false,
+         "rightColumn": 64.0,
+         "dynamicHeight": "FIXED",
+         "widgetId": "v4xp07j1bq",
+         "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+         "optionValue": "code",
+         "minWidth": 450.0,
+         "isVisible": true,
+         "label": "Event",
+         "version": 1.0,
+         "parentId": "0",
+         "labelAlignment": "left",
+         "renderMode": "CANVAS",
+         "isLoading": false,
+         "mobileTopRow": 27.0,
+         "optionLabel": "name",
+         "responsiveBehavior": "fill",
+         "originalTopRow": 6.0,
+         "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+         "mobileLeftColumn": 14.0,
+         "maxDynamicHeight": 9000.0,
+         "originalBottomRow": 13.0,
+         "minDynamicHeight": 4.0
+        },
+        {
+         "resetFormOnClick": false,
+         "needsErrorInfo": false,
+         "boxShadow": "none",
+         "mobileBottomRow": 31.0,
+         "widgetName": "RegisterButton",
+         "onClick": "{{Registrar.register()}}",
+         "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
+         "topRow": 17.0,
+         "bottomRow": 21.0,
+         "parentRowSpace": 10.0,
+         "type": "BUTTON_WIDGET",
+         "mobileRightColumn": 34.0,
+         "animateLoading": true,
+         "parentColumnSpace": 9.3125,
+         "dynamicTriggerPathList": [
+          {
+           "key": "onClick"
+          }
+         ],
+         "leftColumn": 21.0,
+         "dynamicBindingPathList": [
+          {
+           "key": "buttonColor"
+          },
+          {
+           "key": "borderRadius"
+          }
+         ],
+         "text": "Register",
+         "isDisabled": false,
+         "key": "ll7rqlhih3",
+         "rightColumn": 42.0,
+         "isDefaultClickDisabled": true,
+         "widgetId": "02lv8rsj1r",
+         "minWidth": 120.0,
+         "isVisible": true,
+         "recaptchaType": "V3",
+         "version": 1.0,
+         "parentId": "0",
+         "renderMode": "CANVAS",
+         "isLoading": false,
+         "mobileTopRow": 27.0,
+         "responsiveBehavior": "hug",
+         "originalTopRow": 16.0,
+         "disabledWhenInvalid": false,
+         "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+         "mobileLeftColumn": 18.0,
+         "originalBottomRow": 20.0,
+         "buttonVariant": "PRIMARY",
+         "placement": "CENTER"
+        },
+        {
+         "resetFormOnClick": false,
+         "needsErrorInfo": false,
+         "boxShadow": "none",
+         "mobileBottomRow": 31.0,
+         "widgetName": "ResetButton",
+         "onClick": "{{Registrar.reset()}}",
+         "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
+         "topRow": 17.0,
+         "bottomRow": 21.0,
+         "parentRowSpace": 10.0,
+         "type": "BUTTON_WIDGET",
+         "mobileRightColumn": 34.0,
+         "animateLoading": true,
+         "parentColumnSpace": 9.3125,
+         "dynamicTriggerPathList": [
+          {
+           "key": "onClick"
+          }
+         ],
+         "leftColumn": 42.0,
+         "dynamicBindingPathList": [
+          {
+           "key": "buttonColor"
+          },
+          {
+           "key": "borderRadius"
+          }
+         ],
+         "text": "Reset sample data",
+         "isDisabled": false,
+         "key": "ll7rqlhih3",
+         "rightColumn": 64.0,
+         "isDefaultClickDisabled": true,
+         "widgetId": "duokbo5ciz",
+         "minWidth": 120.0,
+         "isVisible": true,
+         "recaptchaType": "V3",
+         "version": 1.0,
+         "parentId": "0",
+         "renderMode": "CANVAS",
+         "isLoading": false,
+         "mobileTopRow": 27.0,
+         "responsiveBehavior": "hug",
+         "originalTopRow": 16.0,
+         "disabledWhenInvalid": false,
+         "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+         "mobileLeftColumn": 18.0,
+         "originalBottomRow": 20.0,
+         "buttonVariant": "SECONDARY",
+         "placement": "CENTER"
+        },
+        {
+         "needsErrorInfo": false,
+         "mobileBottomRow": 31.0,
+         "widgetName": "ResultText",
+         "topRow": 23.0,
+         "bottomRow": 27.0,
+         "parentRowSpace": 10.0,
+         "type": "TEXT_WIDGET",
+         "mobileRightColumn": 34.0,
+         "animateLoading": true,
+         "overflow": "NONE",
+         "fontFamily": "{{appsmith.theme.fontFamily.appFont}}",
+         "parentColumnSpace": 9.3125,
+         "leftColumn": 0.0,
+         "dynamicBindingPathList": [
+          {
+           "key": "truncateButtonColor"
+          },
+          {
+           "key": "fontFamily"
+          },
+          {
+           "key": "borderRadius"
+          },
+          {
+           "key": "text"
+          }
+         ],
+         "shouldTruncate": false,
+         "truncateButtonColor": "{{appsmith.theme.colors.primaryColor}}",
+         "text": "{{ appsmith.store.a6_result ? [appsmith.store.a6_result.status, appsmith.store.a6_result.reasonCode, appsmith.store.a6_result.message, (appsmith.store.a6_result.seatsLeft === null || appsmith.store.a6_result.seatsLeft === undefined) ? '' : 'Seats left: ' + appsmith.store.a6_result.seatsLeft].filter(Boolean).join(' — ') : 'Fill in the form and press Register.' }}",
+         "key": "6lo7p80tmm",
+         "rightColumn": 64.0,
+         "textAlign": "LEFT",
+         "dynamicHeight": "AUTO_HEIGHT",
+         "widgetId": "psh0xhzugm",
+         "minWidth": 450.0,
+         "isVisible": true,
+         "fontStyle": "BOLD",
+         "textColor": "#231F20",
+         "version": 1.0,
+         "parentId": "0",
+         "renderMode": "CANVAS",
+         "isLoading": false,
+         "mobileTopRow": 27.0,
+         "responsiveBehavior": "fill",
+         "originalTopRow": 22.0,
+         "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+         "mobileLeftColumn": 18.0,
+         "maxDynamicHeight": 9000.0,
+         "originalBottomRow": 29.0,
+         "fontSize": "1rem",
+         "minDynamicHeight": 4.0
+        },
+        {
+         "boxShadow": "{{appsmith.theme.boxShadow.appBoxShadow}}",
+         "borderColor": "#E0DEDE",
+         "isVisibleDownload": true,
+         "topRow": 30.0,
+         "isSortable": true,
+         "type": "TABLE_WIDGET_V2",
+         "inlineEditingSaveOption": "ROW_LEVEL",
+         "animateLoading": true,
+         "dynamicBindingPathList": [
+          {
+           "key": "accentColor"
+          },
+          {
+           "key": "borderRadius"
+          },
+          {
+           "key": "boxShadow"
+          },
+          {
+           "key": "tableData"
+          },
+          {
+           "key": "primaryColumns.event.computedValue"
+          },
+          {
+           "key": "primaryColumns.deadline.computedValue"
+          },
+          {
+           "key": "primaryColumns.seats_left.computedValue"
+          }
+         ],
+         "leftColumn": 0.0,
+         "delimiter": ",",
+         "customIsLoadingValue": "",
+         "defaultSelectedRowIndex": 0.0,
+         "flexVerticalAlignment": "start",
+         "cachedTableData": {},
+         "dynamicHeight": "FIXED",
+         "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+         "isVisibleFilters": false,
+         "isVisible": true,
+         "enableClientSideSearch": true,
+         "version": 2.0,
+         "totalRecordsCount": 0.0,
+         "isLoading": false,
+         "childStylesheet": {
+          "button": {
+           "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
+           "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+           "boxShadow": "none"
+          },
+          "menuButton": {
+           "menuColor": "{{appsmith.theme.colors.primaryColor}}",
+           "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+           "boxShadow": "none"
+          },
+          "iconButton": {
+           "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
+           "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+           "boxShadow": "none"
+          },
+          "editActions": {
+           "saveButtonColor": "{{appsmith.theme.colors.primaryColor}}",
+           "saveBorderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+           "discardButtonColor": "{{appsmith.theme.colors.primaryColor}}",
+           "discardBorderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}"
+          }
+         },
+         "customIsLoading": false,
+         "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+         "columnUpdatedAt": 1795760026589.0,
+         "originalBottomRow": 46.0,
+         "defaultSelectedRowIndices": [
+          0.0
+         ],
+         "needsErrorInfo": false,
+         "mobileBottomRow": 55.0,
+         "widgetName": "EventsTable",
+         "defaultPageSize": 0.0,
+         "columnOrder": [
+          "event",
+          "deadline",
+          "seats_left"
+         ],
+         "dynamicPropertyPathList": [],
+         "bottomRow": 54.0,
+         "columnWidthMap": {},
+         "parentRowSpace": 10.0,
+         "mobileRightColumn": 34.0,
+         "parentColumnSpace": 9.3125,
+         "dynamicTriggerPathList": [],
+         "borderWidth": "1",
+         "primaryColumns": {
+          "event": {
+           "allowCellWrapping": false,
+           "allowHeaderWrapping": false,
+           "allowSameOptionsInNewRow": true,
+           "index": 0.0,
+           "width": 150.0,
+           "originalId": "event",
+           "id": "event",
+           "alias": "event",
+           "horizontalAlignment": "LEFT",
+           "verticalAlignment": "CENTER",
+           "columnType": "text",
+           "textColor": "",
+           "textSize": "0.875rem",
+           "fontStyle": "",
+           "enableFilter": true,
+           "enableSort": true,
+           "isVisible": true,
+           "isDisabled": false,
+           "isCellEditable": false,
+           "isEditable": false,
+           "isCellVisible": true,
+           "isDerived": false,
+           "label": "event",
+           "isSaveVisible": true,
+           "isDiscardVisible": true,
+           "computedValue": "{{(() => { const tableData = EventsTable.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"event\"])) : event })()}}",
+           "sticky": "",
+           "validation": {},
+           "currencyCode": "USD",
+           "decimals": 0.0,
+           "thousandSeparator": true,
+           "notation": "standard",
+           "cellBackground": ""
+          },
+          "deadline": {
+           "allowCellWrapping": false,
+           "allowHeaderWrapping": false,
+           "allowSameOptionsInNewRow": true,
+           "index": 1.0,
+           "width": 150.0,
+           "originalId": "deadline",
+           "id": "deadline",
+           "alias": "deadline",
+           "horizontalAlignment": "LEFT",
+           "verticalAlignment": "CENTER",
+           "columnType": "text",
+           "textColor": "",
+           "textSize": "0.875rem",
+           "fontStyle": "",
+           "enableFilter": true,
+           "enableSort": true,
+           "isVisible": true,
+           "isDisabled": false,
+           "isCellEditable": false,
+           "isEditable": false,
+           "isCellVisible": true,
+           "isDerived": false,
+           "label": "deadline",
+           "isSaveVisible": true,
+           "isDiscardVisible": true,
+           "computedValue": "{{(() => { const tableData = EventsTable.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"deadline\"])) : deadline })()}}",
+           "sticky": "",
+           "validation": {},
+           "currencyCode": "USD",
+           "decimals": 0.0,
+           "thousandSeparator": true,
+           "notation": "standard",
+           "cellBackground": ""
+          },
+          "seats_left": {
+           "allowCellWrapping": false,
+           "allowHeaderWrapping": false,
+           "allowSameOptionsInNewRow": true,
+           "index": 2.0,
+           "width": 150.0,
+           "originalId": "seats_left",
+           "id": "seats_left",
+           "alias": "seats_left",
+           "horizontalAlignment": "LEFT",
+           "verticalAlignment": "CENTER",
+           "columnType": "text",
+           "textColor": "",
+           "textSize": "0.875rem",
+           "fontStyle": "",
+           "enableFilter": true,
+           "enableSort": true,
+           "isVisible": true,
+           "isDisabled": false,
+           "isCellEditable": false,
+           "isEditable": false,
+           "isCellVisible": true,
+           "isDerived": false,
+           "label": "seats_left",
+           "isSaveVisible": true,
+           "isDiscardVisible": true,
+           "computedValue": "{{(() => { const tableData = EventsTable.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"seats_left\"])) : seats_left })()}}",
+           "sticky": "",
+           "validation": {},
+           "currencyCode": "USD",
+           "decimals": 0.0,
+           "thousandSeparator": true,
+           "notation": "standard",
+           "cellBackground": ""
+          }
+         },
+         "key": "7yv3l8r7tg",
+         "canFreezeColumn": true,
+         "endOfData": false,
+         "rightColumn": 64.0,
+         "textSize": "0.875rem",
+         "widgetId": "4euomnkmyc",
+         "minWidth": 450.0,
+         "tableData": "{{ (appsmith.store.a6_events || Registrar.sample).map(e => ({ event: e.id + ' · ' + e.title, deadline: e.deadline, seats_left: (e.capacity - e.registrations.length) + ' of ' + e.capacity })) }}",
+         "label": "Data",
+         "searchKey": "",
+         "parentId": "0",
+         "renderMode": "CANVAS",
+         "mobileTopRow": 27.0,
+         "horizontalAlignment": "LEFT",
+         "isVisibleSearch": true,
+         "autoHeightRowCount": 10.0,
+         "responsiveBehavior": "fill",
+         "originalTopRow": 30.0,
+         "mobileLeftColumn": 0.0,
+         "isVisiblePagination": true,
+         "maxDynamicHeight": 9000.0,
+         "minDynamicHeight": 4.0,
+         "verticalAlignment": "CENTER"
+        },
+        {
+         "boxShadow": "{{appsmith.theme.boxShadow.appBoxShadow}}",
+         "borderColor": "#E0DEDE",
+         "isVisibleDownload": true,
+         "topRow": 55.0,
+         "isSortable": true,
+         "type": "TABLE_WIDGET_V2",
+         "inlineEditingSaveOption": "ROW_LEVEL",
+         "animateLoading": true,
+         "dynamicBindingPathList": [
+          {
+           "key": "accentColor"
+          },
+          {
+           "key": "borderRadius"
+          },
+          {
+           "key": "boxShadow"
+          },
+          {
+           "key": "tableData"
+          },
+          {
+           "key": "primaryColumns.event.computedValue"
+          },
+          {
+           "key": "primaryColumns.student_id.computedValue"
+          },
+          {
+           "key": "primaryColumns.full_name.computedValue"
+          }
+         ],
+         "leftColumn": 0.0,
+         "delimiter": ",",
+         "customIsLoadingValue": "",
+         "defaultSelectedRowIndex": 0.0,
+         "flexVerticalAlignment": "start",
+         "cachedTableData": {},
+         "dynamicHeight": "FIXED",
+         "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+         "isVisibleFilters": false,
+         "isVisible": true,
+         "enableClientSideSearch": true,
+         "version": 2.0,
+         "totalRecordsCount": 0.0,
+         "isLoading": false,
+         "childStylesheet": {
+          "button": {
+           "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
+           "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+           "boxShadow": "none"
+          },
+          "menuButton": {
+           "menuColor": "{{appsmith.theme.colors.primaryColor}}",
+           "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+           "boxShadow": "none"
+          },
+          "iconButton": {
+           "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
+           "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+           "boxShadow": "none"
+          },
+          "editActions": {
+           "saveButtonColor": "{{appsmith.theme.colors.primaryColor}}",
+           "saveBorderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+           "discardButtonColor": "{{appsmith.theme.colors.primaryColor}}",
+           "discardBorderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}"
+          }
+         },
+         "customIsLoading": false,
+         "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+         "columnUpdatedAt": 1795760026807.0,
+         "originalBottomRow": 68.0,
+         "defaultSelectedRowIndices": [
+          0.0
+         ],
+         "needsErrorInfo": false,
+         "mobileBottomRow": 55.0,
+         "widgetName": "RegistrationsTable",
+         "defaultPageSize": 0.0,
+         "columnOrder": [
+          "event",
+          "student_id",
+          "full_name"
+         ],
+         "dynamicPropertyPathList": [],
+         "bottomRow": 80.0,
+         "columnWidthMap": {},
+         "parentRowSpace": 10.0,
+         "mobileRightColumn": 34.0,
+         "parentColumnSpace": 9.3125,
+         "dynamicTriggerPathList": [],
+         "borderWidth": "1",
+         "primaryColumns": {
+          "event": {
+           "allowCellWrapping": false,
+           "allowHeaderWrapping": false,
+           "allowSameOptionsInNewRow": true,
+           "index": 0.0,
+           "width": 150.0,
+           "originalId": "event",
+           "id": "event",
+           "alias": "event",
+           "horizontalAlignment": "LEFT",
+           "verticalAlignment": "CENTER",
+           "columnType": "text",
+           "textColor": "",
+           "textSize": "0.875rem",
+           "fontStyle": "",
+           "enableFilter": true,
+           "enableSort": true,
+           "isVisible": true,
+           "isDisabled": false,
+           "isCellEditable": false,
+           "isEditable": false,
+           "isCellVisible": true,
+           "isDerived": false,
+           "label": "event",
+           "isSaveVisible": true,
+           "isDiscardVisible": true,
+           "computedValue": "{{(() => { const tableData = RegistrationsTable.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"event\"])) : event })()}}",
+           "sticky": "",
+           "validation": {},
+           "currencyCode": "USD",
+           "decimals": 0.0,
+           "thousandSeparator": true,
+           "notation": "standard",
+           "cellBackground": ""
+          },
+          "student_id": {
+           "allowCellWrapping": false,
+           "allowHeaderWrapping": false,
+           "allowSameOptionsInNewRow": true,
+           "index": 1.0,
+           "width": 150.0,
+           "originalId": "student_id",
+           "id": "student_id",
+           "alias": "student_id",
+           "horizontalAlignment": "LEFT",
+           "verticalAlignment": "CENTER",
+           "columnType": "text",
+           "textColor": "",
+           "textSize": "0.875rem",
+           "fontStyle": "",
+           "enableFilter": true,
+           "enableSort": true,
+           "isVisible": true,
+           "isDisabled": false,
+           "isCellEditable": false,
+           "isEditable": false,
+           "isCellVisible": true,
+           "isDerived": false,
+           "label": "student_id",
+           "isSaveVisible": true,
+           "isDiscardVisible": true,
+           "computedValue": "{{(() => { const tableData = RegistrationsTable.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"student_id\"])) : student_id })()}}",
+           "sticky": "",
+           "validation": {},
+           "currencyCode": "USD",
+           "decimals": 0.0,
+           "thousandSeparator": true,
+           "notation": "standard",
+           "cellBackground": ""
+          },
+          "full_name": {
+           "allowCellWrapping": false,
+           "allowHeaderWrapping": false,
+           "allowSameOptionsInNewRow": true,
+           "index": 2.0,
+           "width": 150.0,
+           "originalId": "full_name",
+           "id": "full_name",
+           "alias": "full_name",
+           "horizontalAlignment": "LEFT",
+           "verticalAlignment": "CENTER",
+           "columnType": "text",
+           "textColor": "",
+           "textSize": "0.875rem",
+           "fontStyle": "",
+           "enableFilter": true,
+           "enableSort": true,
+           "isVisible": true,
+           "isDisabled": false,
+           "isCellEditable": false,
+           "isEditable": false,
+           "isCellVisible": true,
+           "isDerived": false,
+           "label": "full_name",
+           "isSaveVisible": true,
+           "isDiscardVisible": true,
+           "computedValue": "{{(() => { const tableData = RegistrationsTable.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"full_name\"])) : full_name })()}}",
+           "sticky": "",
+           "validation": {},
+           "currencyCode": "USD",
+           "decimals": 0.0,
+           "thousandSeparator": true,
+           "notation": "standard",
+           "cellBackground": ""
+          }
+         },
+         "key": "7yv3l8r7tg",
+         "canFreezeColumn": true,
+         "endOfData": false,
+         "rightColumn": 64.0,
+         "textSize": "0.875rem",
+         "widgetId": "uca275mlqh",
+         "minWidth": 450.0,
+         "tableData": "{{ (appsmith.store.a6_events || Registrar.sample).flatMap(e => e.registrations.map(r => ({ event: e.id, student_id: r.studentId, full_name: r.fullName }))) }}",
+         "label": "Data",
+         "searchKey": "",
+         "parentId": "0",
+         "renderMode": "CANVAS",
+         "mobileTopRow": 27.0,
+         "horizontalAlignment": "LEFT",
+         "isVisibleSearch": true,
+         "autoHeightRowCount": 10.0,
+         "responsiveBehavior": "fill",
+         "originalTopRow": 47.0,
+         "mobileLeftColumn": 0.0,
+         "isVisiblePagination": true,
+         "maxDynamicHeight": 9000.0,
+         "minDynamicHeight": 4.0,
+         "verticalAlignment": "CENTER"
+        },
+        {
+         "needsErrorInfo": false,
+         "boxShadow": "none",
+         "mobileBottomRow": 34.0,
+         "widgetName": "NowInput",
+         "topRow": 15.0,
+         "bottomRow": 22.0,
+         "parentRowSpace": 10.0,
+         "labelWidth": 5.0,
+         "autoFocus": false,
+         "type": "INPUT_WIDGET_V2",
+         "mobileRightColumn": 34.0,
+         "animateLoading": true,
+         "parentColumnSpace": 9.3125,
+         "resetOnSubmit": true,
+         "leftColumn": 0.0,
+         "dynamicBindingPathList": [
+          {
+           "key": "accentColor"
+          },
+          {
+           "key": "borderRadius"
+          }
+         ],
+         "labelPosition": "Top",
+         "labelStyle": "",
+         "inputType": "TEXT",
+         "isDisabled": false,
+         "key": "kta3we09mj",
+         "labelTextSize": "0.875rem",
+         "isRequired": false,
+         "rightColumn": 21.0,
+         "dynamicHeight": "FIXED",
+         "widgetId": "a6wat2e5nn",
+         "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+         "showStepArrows": false,
+         "minWidth": 450.0,
+         "isVisible": true,
+         "label": "Now (YYYY-MM-DD HH:MM)",
+         "version": 2.0,
+         "parentId": "0",
+         "labelAlignment": "left",
+         "renderMode": "CANVAS",
+         "isLoading": false,
+         "mobileTopRow": 27.0,
+         "responsiveBehavior": "fill",
+         "originalTopRow": 14.0,
+         "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+         "mobileLeftColumn": 14.0,
+         "maxDynamicHeight": 9000.0,
+         "originalBottomRow": 21.0,
+         "iconAlign": "left",
+         "defaultText": "2026-11-27 11:00",
+         "minDynamicHeight": 4.0
+        }
+       ]
+      },
+      "layoutOnLoadActions": [],
+      "layoutOnLoadActionErrors": [],
+      "validOnPageLoadActions": true,
+      "id": "Page1",
+      "deleted": false,
+      "policies": [],
+      "userPermissions": []
+     }
+    ],
+    "userPermissions": [],
+    "policyMap": {}
+   },
+   "gitSyncId": "6b091eb60bd2f1c8de87124d_fdef8e1a-1d70-45ec-b3f3-d1b781b28f58",
+   "deleted": false
+  }
+ ],
+ "actionList": [
+  {
+   "pluginType": "JS",
+   "pluginId": "js-plugin",
+   "unpublishedAction": {
+    "name": "text",
+    "fullyQualifiedName": "Registrar.text",
+    "datasource": {
+     "name": "UNUSED_DATASOURCE",
+     "pluginId": "js-plugin",
+     "messages": [],
+     "isAutoGenerated": false,
+     "deleted": false,
+     "policyMap": {},
+     "policies": [],
+     "userPermissions": []
+    },
+    "pageId": "Page1",
+    "collectionId": "Page1_Registrar",
+    "actionConfiguration": {
+     "timeoutInMillisecond": 10000.0,
+     "paginationType": "NONE",
+     "encodeParamsToggle": true,
+     "body": "function (v) {\n  return v === undefined || v === null ? \"\" : String(v).trim();\n}",
+     "selfReferencingDataPaths": [],
+     "jsArguments": [
+      {
+       "name": "v"
+      }
+     ]
+    },
+    "runBehaviour": "MANUAL",
+    "dynamicBindingPathList": [
+     {
+      "key": "body"
+     }
+    ],
+    "isValid": true,
+    "invalids": [],
+    "messages": [],
+    "jsonPathKeys": [
+     "function (v) {\n  return v === undefined || v === null ? \"\" : String(v).trim();\n}"
+    ],
+    "userSetOnLoad": false,
+    "confirmBeforeExecute": false,
+    "policyMap": {},
+    "userPermissions": [],
+    "createdAt": "2026-11-27T06:11:42Z"
+   },
+   "publishedAction": {
+    "name": "text",
+    "fullyQualifiedName": "Registrar.text",
+    "datasource": {
+     "name": "UNUSED_DATASOURCE",
+     "pluginId": "js-plugin",
+     "messages": [],
+     "isAutoGenerated": false,
+     "deleted": false,
+     "policyMap": {},
+     "policies": [],
+     "userPermissions": []
+    },
+    "pageId": "Page1",
+    "collectionId": "Page1_Registrar",
+    "actionConfiguration": {
+     "timeoutInMillisecond": 10000.0,
+     "paginationType": "NONE",
+     "encodeParamsToggle": true,
+     "body": "function (v) {\n  return v === undefined || v === null ? \"\" : String(v).trim();\n}",
+     "selfReferencingDataPaths": [],
+     "jsArguments": [
+      {
+       "name": "v"
+      }
+     ]
+    },
+    "runBehaviour": "MANUAL",
+    "dynamicBindingPathList": [
+     {
+      "key": "body"
+     }
+    ],
+    "isValid": true,
+    "invalids": [],
+    "messages": [],
+    "jsonPathKeys": [
+     "function (v) {\n  return v === undefined || v === null ? \"\" : String(v).trim();\n}"
+    ],
+    "userSetOnLoad": false,
+    "confirmBeforeExecute": false,
+    "policyMap": {},
+    "userPermissions": [],
+    "createdAt": "2026-11-27T06:11:42Z"
+   },
+   "gitSyncId": "6b091eb60bd2f1c8de87124d_1dc507cb-aad1-4650-9ba7-d4611ee5fe37",
+   "id": "Page1_Registrar.text",
+   "deleted": false
+  },
+  {
+   "pluginType": "JS",
+   "pluginId": "js-plugin",
+   "unpublishedAction": {
+    "name": "seatsLeft",
+    "fullyQualifiedName": "Registrar.seatsLeft",
+    "datasource": {
+     "name": "UNUSED_DATASOURCE",
+     "pluginId": "js-plugin",
+     "messages": [],
+     "isAutoGenerated": false,
+     "deleted": false,
+     "policyMap": {},
+     "policies": [],
+     "userPermissions": []
+    },
+    "pageId": "Page1",
+    "collectionId": "Page1_Registrar",
+    "actionConfiguration": {
+     "timeoutInMillisecond": 10000.0,
+     "paginationType": "NONE",
+     "encodeParamsToggle": true,
+     "body": "function (e) {\n  return e.capacity - e.registrations.length;\n}",
+     "selfReferencingDataPaths": [],
+     "jsArguments": [
+      {
+       "name": "e"
+      }
+     ]
+    },
+    "runBehaviour": "MANUAL",
+    "dynamicBindingPathList": [
+     {
+      "key": "body"
+     }
+    ],
+    "isValid": true,
+    "invalids": [],
+    "messages": [],
+    "jsonPathKeys": [
+     "function (e) {\n  return e.capacity - e.registrations.length;\n}"
+    ],
+    "userSetOnLoad": false,
+    "confirmBeforeExecute": false,
+    "policyMap": {},
+    "userPermissions": [],
+    "createdAt": "2026-11-27T06:11:42Z"
+   },
+   "publishedAction": {
+    "name": "seatsLeft",
+    "fullyQualifiedName": "Registrar.seatsLeft",
+    "datasource": {
+     "name": "UNUSED_DATASOURCE",
+     "pluginId": "js-plugin",
+     "messages": [],
+     "isAutoGenerated": false,
+     "deleted": false,
+     "policyMap": {},
+     "policies": [],
+     "userPermissions": []
+    },
+    "pageId": "Page1",
+    "collectionId": "Page1_Registrar",
+    "actionConfiguration": {
+     "timeoutInMillisecond": 10000.0,
+     "paginationType": "NONE",
+     "encodeParamsToggle": true,
+     "body": "function (e) {\n  return e.capacity - e.registrations.length;\n}",
+     "selfReferencingDataPaths": [],
+     "jsArguments": [
+      {
+       "name": "e"
+      }
+     ]
+    },
+    "runBehaviour": "MANUAL",
+    "dynamicBindingPathList": [
+     {
+      "key": "body"
+     }
+    ],
+    "isValid": true,
+    "invalids": [],
+    "messages": [],
+    "jsonPathKeys": [
+     "function (e) {\n  return e.capacity - e.registrations.length;\n}"
+    ],
+    "userSetOnLoad": false,
+    "confirmBeforeExecute": false,
+    "policyMap": {},
+    "userPermissions": [],
+    "createdAt": "2026-11-27T06:11:42Z"
+   },
+   "gitSyncId": "6b091eb60bd2f1c8de87124d_9b86279e-44fa-4408-b605-ad09af8f6e1c",
+   "id": "Page1_Registrar.seatsLeft",
+   "deleted": false
+  },
+  {
+   "pluginType": "JS",
+   "pluginId": "js-plugin",
+   "unpublishedAction": {
+    "name": "isValidDateTime",
+    "fullyQualifiedName": "Registrar.isValidDateTime",
+    "datasource": {
+     "name": "UNUSED_DATASOURCE",
+     "pluginId": "js-plugin",
+     "messages": [],
+     "isAutoGenerated": false,
+     "deleted": false,
+     "policyMap": {},
+     "policies": [],
+     "userPermissions": []
+    },
+    "pageId": "Page1",
+    "collectionId": "Page1_Registrar",
+    "actionConfiguration": {
+     "timeoutInMillisecond": 10000.0,
+     "paginationType": "NONE",
+     "encodeParamsToggle": true,
+     "body": "function (v) {\n  const m = (/^(\\d{4})-(\\d{2})-(\\d{2}) (\\d{2}):(\\d{2})$/).exec(v);\n  if (!m) return false;\n  const [y, mo, d, h, mi] = m.slice(1).map(Number);\n  if (mo < 1 || mo > 12 || h > 23 || mi > 59) return false;\n  const dt = new Date(Date.UTC(y, mo - 1, d));\n  return dt.getUTCFullYear() === y && dt.getUTCMonth() === mo - 1 && dt.getUTCDate() === d;\n}",
+     "selfReferencingDataPaths": [],
+     "jsArguments": [
+      {
+       "name": "v"
+      }
+     ]
+    },
+    "runBehaviour": "MANUAL",
+    "dynamicBindingPathList": [
+     {
+      "key": "body"
+     }
+    ],
+    "isValid": true,
+    "invalids": [],
+    "messages": [],
+    "jsonPathKeys": [
+     "function (v) {\n  const m = (/^(\\d{4})-(\\d{2})-(\\d{2}) (\\d{2}):(\\d{2})$/).exec(v);\n  if (!m) return false;\n  const [y, mo, d, h, mi] = m.slice(1).map(Number);\n  if (mo < 1 || mo > 12 || h > 23 || mi > 59) return false;\n  const dt = new Date(Date.UTC(y, mo - 1, d));\n  return dt.getUTCFullYear() === y && dt.getUTCMonth() === mo - 1 && dt.getUTCDate() === d;\n}"
+    ],
+    "userSetOnLoad": false,
+    "confirmBeforeExecute": false,
+    "policyMap": {},
+    "userPermissions": [],
+    "createdAt": "2026-11-27T06:11:42Z"
+   },
+   "publishedAction": {
+    "name": "isValidDateTime",
+    "fullyQualifiedName": "Registrar.isValidDateTime",
+    "datasource": {
+     "name": "UNUSED_DATASOURCE",
+     "pluginId": "js-plugin",
+     "messages": [],
+     "isAutoGenerated": false,
+     "deleted": false,
+     "policyMap": {},
+     "policies": [],
+     "userPermissions": []
+    },
+    "pageId": "Page1",
+    "collectionId": "Page1_Registrar",
+    "actionConfiguration": {
+     "timeoutInMillisecond": 10000.0,
+     "paginationType": "NONE",
+     "encodeParamsToggle": true,
+     "body": "function (v) {\n  const m = (/^(\\d{4})-(\\d{2})-(\\d{2}) (\\d{2}):(\\d{2})$/).exec(v);\n  if (!m) return false;\n  const [y, mo, d, h, mi] = m.slice(1).map(Number);\n  if (mo < 1 || mo > 12 || h > 23 || mi > 59) return false;\n  const dt = new Date(Date.UTC(y, mo - 1, d));\n  return dt.getUTCFullYear() === y && dt.getUTCMonth() === mo - 1 && dt.getUTCDate() === d;\n}",
+     "selfReferencingDataPaths": [],
+     "jsArguments": [
+      {
+       "name": "v"
+      }
+     ]
+    },
+    "runBehaviour": "MANUAL",
+    "dynamicBindingPathList": [
+     {
+      "key": "body"
+     }
+    ],
+    "isValid": true,
+    "invalids": [],
+    "messages": [],
+    "jsonPathKeys": [
+     "function (v) {\n  const m = (/^(\\d{4})-(\\d{2})-(\\d{2}) (\\d{2}):(\\d{2})$/).exec(v);\n  if (!m) return false;\n  const [y, mo, d, h, mi] = m.slice(1).map(Number);\n  if (mo < 1 || mo > 12 || h > 23 || mi > 59) return false;\n  const dt = new Date(Date.UTC(y, mo - 1, d));\n  return dt.getUTCFullYear() === y && dt.getUTCMonth() === mo - 1 && dt.getUTCDate() === d;\n}"
+    ],
+    "userSetOnLoad": false,
+    "confirmBeforeExecute": false,
+    "policyMap": {},
+    "userPermissions": [],
+    "createdAt": "2026-11-27T06:11:42Z"
+   },
+   "gitSyncId": "6b091eb60bd2f1c8de87124d_0d5c483d-ef2f-49e4-9e2e-ebe5a0dacff3",
+   "id": "Page1_Registrar.isValidDateTime",
+   "deleted": false
+  },
+  {
+   "pluginType": "JS",
+   "pluginId": "js-plugin",
+   "unpublishedAction": {
+    "name": "validate",
+    "fullyQualifiedName": "Registrar.validate",
+    "datasource": {
+     "name": "UNUSED_DATASOURCE",
+     "pluginId": "js-plugin",
+     "messages": [],
+     "isAutoGenerated": false,
+     "deleted": false,
+     "policyMap": {},
+     "policies": [],
+     "userPermissions": []
+    },
+    "pageId": "Page1",
+    "collectionId": "Page1_Registrar",
+    "actionConfiguration": {
+     "timeoutInMillisecond": 10000.0,
+     "paginationType": "NONE",
+     "encodeParamsToggle": true,
+     "body": "function (req, events) {\n  if (!Registrar.isValidDateTime(Registrar.text(req.now))) return \"INVALID_NOW\";\n  if (!events.some(e => e.id === Registrar.text(req.eventId))) return \"UNKNOWN_EVENT\";\n  if (!(/^\\d{2}[A-Z]\\d{6}$/).test(Registrar.text(req.studentId))) return \"INVALID_STUDENT_ID\";\n  const name = Registrar.text(req.fullName);\n  if (name.length < 2 || name.length > 40 || !(/^[\\p{L} '-]+$/u).test(name)) return \"INVALID_NAME\";\n  return null;\n}",
+     "selfReferencingDataPaths": [],
+     "jsArguments": [
+      {
+       "name": "req"
+      },
+      {
+       "name": "events"
+      }
+     ]
+    },
+    "runBehaviour": "MANUAL",
+    "dynamicBindingPathList": [
+     {
+      "key": "body"
+     }
+    ],
+    "isValid": true,
+    "invalids": [],
+    "messages": [],
+    "jsonPathKeys": [
+     "function (req, events) {\n  if (!Registrar.isValidDateTime(Registrar.text(req.now))) return \"INVALID_NOW\";\n  if (!events.some(e => e.id === Registrar.text(req.eventId))) return \"UNKNOWN_EVENT\";\n  if (!(/^\\d{2}[A-Z]\\d{6}$/).test(Registrar.text(req.studentId))) return \"INVALID_STUDENT_ID\";\n  const name = Registrar.text(req.fullName);\n  if (name.length < 2 || name.length > 40 || !(/^[\\p{L} '-]+$/u).test(name)) return \"INVALID_NAME\";\n  return null;\n}"
+    ],
+    "userSetOnLoad": false,
+    "confirmBeforeExecute": false,
+    "policyMap": {},
+    "userPermissions": [],
+    "createdAt": "2026-11-27T06:11:42Z"
+   },
+   "publishedAction": {
+    "name": "validate",
+    "fullyQualifiedName": "Registrar.validate",
+    "datasource": {
+     "name": "UNUSED_DATASOURCE",
+     "pluginId": "js-plugin",
+     "messages": [],
+     "isAutoGenerated": false,
+     "deleted": false,
+     "policyMap": {},
+     "policies": [],
+     "userPermissions": []
+    },
+    "pageId": "Page1",
+    "collectionId": "Page1_Registrar",
+    "actionConfiguration": {
+     "timeoutInMillisecond": 10000.0,
+     "paginationType": "NONE",
+     "encodeParamsToggle": true,
+     "body": "function (req, events) {\n  if (!Registrar.isValidDateTime(Registrar.text(req.now))) return \"INVALID_NOW\";\n  if (!events.some(e => e.id === Registrar.text(req.eventId))) return \"UNKNOWN_EVENT\";\n  if (!(/^\\d{2}[A-Z]\\d{6}$/).test(Registrar.text(req.studentId))) return \"INVALID_STUDENT_ID\";\n  const name = Registrar.text(req.fullName);\n  if (name.length < 2 || name.length > 40 || !(/^[\\p{L} '-]+$/u).test(name)) return \"INVALID_NAME\";\n  return null;\n}",
+     "selfReferencingDataPaths": [],
+     "jsArguments": [
+      {
+       "name": "req"
+      },
+      {
+       "name": "events"
+      }
+     ]
+    },
+    "runBehaviour": "MANUAL",
+    "dynamicBindingPathList": [
+     {
+      "key": "body"
+     }
+    ],
+    "isValid": true,
+    "invalids": [],
+    "messages": [],
+    "jsonPathKeys": [
+     "function (req, events) {\n  if (!Registrar.isValidDateTime(Registrar.text(req.now))) return \"INVALID_NOW\";\n  if (!events.some(e => e.id === Registrar.text(req.eventId))) return \"UNKNOWN_EVENT\";\n  if (!(/^\\d{2}[A-Z]\\d{6}$/).test(Registrar.text(req.studentId))) return \"INVALID_STUDENT_ID\";\n  const name = Registrar.text(req.fullName);\n  if (name.length < 2 || name.length > 40 || !(/^[\\p{L} '-]+$/u).test(name)) return \"INVALID_NAME\";\n  return null;\n}"
+    ],
+    "userSetOnLoad": false,
+    "confirmBeforeExecute": false,
+    "policyMap": {},
+    "userPermissions": [],
+    "createdAt": "2026-11-27T06:11:42Z"
+   },
+   "gitSyncId": "6b091eb60bd2f1c8de87124d_1fee365a-0e50-4451-a636-a226d59e9f02",
+   "id": "Page1_Registrar.validate",
+   "deleted": false
+  },
+  {
+   "pluginType": "JS",
+   "pluginId": "js-plugin",
+   "unpublishedAction": {
+    "name": "current",
+    "fullyQualifiedName": "Registrar.current",
+    "datasource": {
+     "name": "UNUSED_DATASOURCE",
+     "pluginId": "js-plugin",
+     "messages": [],
+     "isAutoGenerated": false,
+     "deleted": false,
+     "policyMap": {},
+     "policies": [],
+     "userPermissions": []
+    },
+    "pageId": "Page1",
+    "collectionId": "Page1_Registrar",
+    "actionConfiguration": {
+     "timeoutInMillisecond": 10000.0,
+     "paginationType": "NONE",
+     "encodeParamsToggle": true,
+     "body": "function () {\n  return appsmith.store.a6_events || Registrar.sample;\n}",
+     "selfReferencingDataPaths": [],
+     "jsArguments": []
+    },
+    "runBehaviour": "MANUAL",
+    "dynamicBindingPathList": [
+     {
+      "key": "body"
+     }
+    ],
+    "isValid": true,
+    "invalids": [],
+    "messages": [],
+    "jsonPathKeys": [
+     "function () {\n  return appsmith.store.a6_events || Registrar.sample;\n}"
+    ],
+    "userSetOnLoad": false,
+    "confirmBeforeExecute": false,
+    "policyMap": {},
+    "userPermissions": [],
+    "createdAt": "2026-11-27T06:11:42Z"
+   },
+   "publishedAction": {
+    "name": "current",
+    "fullyQualifiedName": "Registrar.current",
+    "datasource": {
+     "name": "UNUSED_DATASOURCE",
+     "pluginId": "js-plugin",
+     "messages": [],
+     "isAutoGenerated": false,
+     "deleted": false,
+     "policyMap": {},
+     "policies": [],
+     "userPermissions": []
+    },
+    "pageId": "Page1",
+    "collectionId": "Page1_Registrar",
+    "actionConfiguration": {
+     "timeoutInMillisecond": 10000.0,
+     "paginationType": "NONE",
+     "encodeParamsToggle": true,
+     "body": "function () {\n  return appsmith.store.a6_events || Registrar.sample;\n}",
+     "selfReferencingDataPaths": [],
+     "jsArguments": []
+    },
+    "runBehaviour": "MANUAL",
+    "dynamicBindingPathList": [
+     {
+      "key": "body"
+     }
+    ],
+    "isValid": true,
+    "invalids": [],
+    "messages": [],
+    "jsonPathKeys": [
+     "function () {\n  return appsmith.store.a6_events || Registrar.sample;\n}"
+    ],
+    "userSetOnLoad": false,
+    "confirmBeforeExecute": false,
+    "policyMap": {},
+    "userPermissions": [],
+    "createdAt": "2026-11-27T06:11:42Z"
+   },
+   "gitSyncId": "6b091eb60bd2f1c8de87124d_b17a3ae9-4919-4eb9-a996-787d9c5f6d76",
+   "id": "Page1_Registrar.current",
+   "deleted": false
+  },
+  {
+   "pluginType": "JS",
+   "pluginId": "js-plugin",
+   "unpublishedAction": {
+    "name": "decide",
+    "fullyQualifiedName": "Registrar.decide",
+    "datasource": {
+     "name": "UNUSED_DATASOURCE",
+     "pluginId": "js-plugin",
+     "messages": [],
+     "isAutoGenerated": false,
+     "deleted": false,
+     "policyMap": {},
+     "policies": [],
+     "userPermissions": []
+    },
+    "pageId": "Page1",
+    "collectionId": "Page1_Registrar",
+    "actionConfiguration": {
+     "timeoutInMillisecond": 10000.0,
+     "paginationType": "NONE",
+     "encodeParamsToggle": true,
+     "body": "function (state, req) {\n  const event = state.find(e => e.id === Registrar.text(req.eventId));\n  const out = (status, code, s = state) => ({\n    result: {\n      status,\n      reasonCode: code,\n      message: Registrar.messages[code],\n      seatsLeft: event ? Registrar.seatsLeft(event) : null\n    },\n    state: s\n  });\n  const bad = Registrar.validate(req, state);\n  if (bad) return out(\"INVALID\", bad);\n  const id = Registrar.text(req.studentId), name = Registrar.text(req.fullName), now = Registrar.text(req.now);\n  if (now >= event.deadline) return out(\"REJECTED\", \"DEADLINE_PASSED\");\n  if (event.registrations.some(r => r.studentId === id)) return out(\"REJECTED\", \"ALREADY_REGISTERED\");\n  if (Registrar.seatsLeft(event) <= 0) return out(\"REJECTED\", \"EVENT_FULL\");\n  const updated = {\n    ...event,\n    registrations: [...event.registrations, {\n      studentId: id,\n      fullName: name\n    }]\n  };\n  const newState = state.map(e => e.id === event.id ? updated : e);\n  return {\n    result: {\n      status: \"REGISTERED\",\n      reasonCode: \"OK\",\n      message: Registrar.messages.OK,\n      seatsLeft: Registrar.seatsLeft(updated)\n    },\n    state: newState\n  };\n}",
+     "selfReferencingDataPaths": [],
+     "jsArguments": [
+      {
+       "name": "state"
+      },
+      {
+       "name": "req"
+      }
+     ]
+    },
+    "runBehaviour": "MANUAL",
+    "dynamicBindingPathList": [
+     {
+      "key": "body"
+     }
+    ],
+    "isValid": true,
+    "invalids": [],
+    "messages": [],
+    "jsonPathKeys": [
+     "function (state, req) {\n  const event = state.find(e => e.id === Registrar.text(req.eventId));\n  const out = (status, code, s = state) => ({\n    result: {\n      status,\n      reasonCode: code,\n      message: Registrar.messages[code],\n      seatsLeft: event ? Registrar.seatsLeft(event) : null\n    },\n    state: s\n  });\n  const bad = Registrar.validate(req, state);\n  if (bad) return out(\"INVALID\", bad);\n  const id = Registrar.text(req.studentId), name = Registrar.text(req.fullName), now = Registrar.text(req.now);\n  if (now >= event.deadline) return out(\"REJECTED\", \"DEADLINE_PASSED\");\n  if (event.registrations.some(r => r.studentId === id)) return out(\"REJECTED\", \"ALREADY_REGISTERED\");\n  if (Registrar.seatsLeft(event) <= 0) return out(\"REJECTED\", \"EVENT_FULL\");\n  const updated = {\n    ...event,\n    registrations: [...event.registrations, {\n      studentId: id,\n      fullName: name\n    }]\n  };\n  const newState = state.map(e => e.id === event.id ? updated : e);\n  return {\n    result: {\n      status: \"REGISTERED\",\n      reasonCode: \"OK\",\n      message: Registrar.messages.OK,\n      seatsLeft: Registrar.seatsLeft(updated)\n    },\n    state: newState\n  };\n}"
+    ],
+    "userSetOnLoad": false,
+    "confirmBeforeExecute": false,
+    "policyMap": {},
+    "userPermissions": [],
+    "createdAt": "2026-11-27T06:11:42Z"
+   },
+   "publishedAction": {
+    "name": "decide",
+    "fullyQualifiedName": "Registrar.decide",
+    "datasource": {
+     "name": "UNUSED_DATASOURCE",
+     "pluginId": "js-plugin",
+     "messages": [],
+     "isAutoGenerated": false,
+     "deleted": false,
+     "policyMap": {},
+     "policies": [],
+     "userPermissions": []
+    },
+    "pageId": "Page1",
+    "collectionId": "Page1_Registrar",
+    "actionConfiguration": {
+     "timeoutInMillisecond": 10000.0,
+     "paginationType": "NONE",
+     "encodeParamsToggle": true,
+     "body": "function (state, req) {\n  const event = state.find(e => e.id === Registrar.text(req.eventId));\n  const out = (status, code, s = state) => ({\n    result: {\n      status,\n      reasonCode: code,\n      message: Registrar.messages[code],\n      seatsLeft: event ? Registrar.seatsLeft(event) : null\n    },\n    state: s\n  });\n  const bad = Registrar.validate(req, state);\n  if (bad) return out(\"INVALID\", bad);\n  const id = Registrar.text(req.studentId), name = Registrar.text(req.fullName), now = Registrar.text(req.now);\n  if (now >= event.deadline) return out(\"REJECTED\", \"DEADLINE_PASSED\");\n  if (event.registrations.some(r => r.studentId === id)) return out(\"REJECTED\", \"ALREADY_REGISTERED\");\n  if (Registrar.seatsLeft(event) <= 0) return out(\"REJECTED\", \"EVENT_FULL\");\n  const updated = {\n    ...event,\n    registrations: [...event.registrations, {\n      studentId: id,\n      fullName: name\n    }]\n  };\n  const newState = state.map(e => e.id === event.id ? updated : e);\n  return {\n    result: {\n      status: \"REGISTERED\",\n      reasonCode: \"OK\",\n      message: Registrar.messages.OK,\n      seatsLeft: Registrar.seatsLeft(updated)\n    },\n    state: newState\n  };\n}",
+     "selfReferencingDataPaths": [],
+     "jsArguments": [
+      {
+       "name": "state"
+      },
+      {
+       "name": "req"
+      }
+     ]
+    },
+    "runBehaviour": "MANUAL",
+    "dynamicBindingPathList": [
+     {
+      "key": "body"
+     }
+    ],
+    "isValid": true,
+    "invalids": [],
+    "messages": [],
+    "jsonPathKeys": [
+     "function (state, req) {\n  const event = state.find(e => e.id === Registrar.text(req.eventId));\n  const out = (status, code, s = state) => ({\n    result: {\n      status,\n      reasonCode: code,\n      message: Registrar.messages[code],\n      seatsLeft: event ? Registrar.seatsLeft(event) : null\n    },\n    state: s\n  });\n  const bad = Registrar.validate(req, state);\n  if (bad) return out(\"INVALID\", bad);\n  const id = Registrar.text(req.studentId), name = Registrar.text(req.fullName), now = Registrar.text(req.now);\n  if (now >= event.deadline) return out(\"REJECTED\", \"DEADLINE_PASSED\");\n  if (event.registrations.some(r => r.studentId === id)) return out(\"REJECTED\", \"ALREADY_REGISTERED\");\n  if (Registrar.seatsLeft(event) <= 0) return out(\"REJECTED\", \"EVENT_FULL\");\n  const updated = {\n    ...event,\n    registrations: [...event.registrations, {\n      studentId: id,\n      fullName: name\n    }]\n  };\n  const newState = state.map(e => e.id === event.id ? updated : e);\n  return {\n    result: {\n      status: \"REGISTERED\",\n      reasonCode: \"OK\",\n      message: Registrar.messages.OK,\n      seatsLeft: Registrar.seatsLeft(updated)\n    },\n    state: newState\n  };\n}"
+    ],
+    "userSetOnLoad": false,
+    "confirmBeforeExecute": false,
+    "policyMap": {},
+    "userPermissions": [],
+    "createdAt": "2026-11-27T06:11:42Z"
+   },
+   "gitSyncId": "6b091eb60bd2f1c8de87124d_a207c225-9132-4fcb-ac92-99fe97f2bc7e",
+   "id": "Page1_Registrar.decide",
+   "deleted": false
+  },
+  {
+   "pluginType": "JS",
+   "pluginId": "js-plugin",
+   "unpublishedAction": {
+    "name": "reset",
+    "fullyQualifiedName": "Registrar.reset",
+    "datasource": {
+     "name": "UNUSED_DATASOURCE",
+     "pluginId": "js-plugin",
+     "messages": [],
+     "isAutoGenerated": false,
+     "deleted": false,
+     "policyMap": {},
+     "policies": [],
+     "userPermissions": []
+    },
+    "pageId": "Page1",
+    "collectionId": "Page1_Registrar",
+    "actionConfiguration": {
+     "timeoutInMillisecond": 10000.0,
+     "paginationType": "NONE",
+     "encodeParamsToggle": true,
+     "body": "async function () {\n  await storeValue(\"a6_events\", JSON.parse(JSON.stringify(Registrar.sample)));\n  await storeValue(\"a6_result\", {\n    status: \"\",\n    reasonCode: \"\",\n    message: \"Sample data restored.\",\n    seatsLeft: null\n  });\n}",
+     "selfReferencingDataPaths": [],
+     "jsArguments": []
+    },
+    "runBehaviour": "MANUAL",
+    "dynamicBindingPathList": [
+     {
+      "key": "body"
+     }
+    ],
+    "isValid": true,
+    "invalids": [],
+    "messages": [],
+    "jsonPathKeys": [
+     "async function () {\n  await storeValue(\"a6_events\", JSON.parse(JSON.stringify(Registrar.sample)));\n  await storeValue(\"a6_result\", {\n    status: \"\",\n    reasonCode: \"\",\n    message: \"Sample data restored.\",\n    seatsLeft: null\n  });\n}"
+    ],
+    "userSetOnLoad": false,
+    "confirmBeforeExecute": false,
+    "policyMap": {},
+    "userPermissions": [],
+    "createdAt": "2026-11-27T06:11:42Z"
+   },
+   "publishedAction": {
+    "name": "reset",
+    "fullyQualifiedName": "Registrar.reset",
+    "datasource": {
+     "name": "UNUSED_DATASOURCE",
+     "pluginId": "js-plugin",
+     "messages": [],
+     "isAutoGenerated": false,
+     "deleted": false,
+     "policyMap": {},
+     "policies": [],
+     "userPermissions": []
+    },
+    "pageId": "Page1",
+    "collectionId": "Page1_Registrar",
+    "actionConfiguration": {
+     "timeoutInMillisecond": 10000.0,
+     "paginationType": "NONE",
+     "encodeParamsToggle": true,
+     "body": "async function () {\n  await storeValue(\"a6_events\", JSON.parse(JSON.stringify(Registrar.sample)));\n  await storeValue(\"a6_result\", {\n    status: \"\",\n    reasonCode: \"\",\n    message: \"Sample data restored.\",\n    seatsLeft: null\n  });\n}",
+     "selfReferencingDataPaths": [],
+     "jsArguments": []
+    },
+    "runBehaviour": "MANUAL",
+    "dynamicBindingPathList": [
+     {
+      "key": "body"
+     }
+    ],
+    "isValid": true,
+    "invalids": [],
+    "messages": [],
+    "jsonPathKeys": [
+     "async function () {\n  await storeValue(\"a6_events\", JSON.parse(JSON.stringify(Registrar.sample)));\n  await storeValue(\"a6_result\", {\n    status: \"\",\n    reasonCode: \"\",\n    message: \"Sample data restored.\",\n    seatsLeft: null\n  });\n}"
+    ],
+    "userSetOnLoad": false,
+    "confirmBeforeExecute": false,
+    "policyMap": {},
+    "userPermissions": [],
+    "createdAt": "2026-11-27T06:11:42Z"
+   },
+   "gitSyncId": "6b091eb60bd2f1c8de87124d_1db0ac4a-0b8f-4cf7-813a-e6b3e5a6dbe2",
+   "id": "Page1_Registrar.reset",
+   "deleted": false
+  },
+  {
+   "pluginType": "JS",
+   "pluginId": "js-plugin",
+   "unpublishedAction": {
+    "name": "register",
+    "fullyQualifiedName": "Registrar.register",
+    "datasource": {
+     "name": "UNUSED_DATASOURCE",
+     "pluginId": "js-plugin",
+     "messages": [],
+     "isAutoGenerated": false,
+     "deleted": false,
+     "policyMap": {},
+     "policies": [],
+     "userPermissions": []
+    },
+    "pageId": "Page1",
+    "collectionId": "Page1_Registrar",
+    "actionConfiguration": {
+     "timeoutInMillisecond": 10000.0,
+     "paginationType": "NONE",
+     "encodeParamsToggle": true,
+     "body": "async function () {\n  const req = {\n    studentId: StudentIdInput.text,\n    fullName: NameInput.text,\n    eventId: EventSelect.selectedOptionValue,\n    now: NowInput.text\n  };\n  const before = Registrar.current();\n  const {result, state} = Registrar.decide(before, req);\n  if (state !== before) await storeValue(\"a6_events\", state);\n  await storeValue(\"a6_result\", result);\n  return result;\n}",
+     "selfReferencingDataPaths": [],
+     "jsArguments": []
+    },
+    "runBehaviour": "MANUAL",
+    "dynamicBindingPathList": [
+     {
+      "key": "body"
+     }
+    ],
+    "isValid": true,
+    "invalids": [],
+    "messages": [],
+    "jsonPathKeys": [
+     "async function () {\n  const req = {\n    studentId: StudentIdInput.text,\n    fullName: NameInput.text,\n    eventId: EventSelect.selectedOptionValue,\n    now: NowInput.text\n  };\n  const before = Registrar.current();\n  const {result, state} = Registrar.decide(before, req);\n  if (state !== before) await storeValue(\"a6_events\", state);\n  await storeValue(\"a6_result\", result);\n  return result;\n}"
+    ],
+    "userSetOnLoad": false,
+    "confirmBeforeExecute": false,
+    "policyMap": {},
+    "userPermissions": [],
+    "createdAt": "2026-11-27T06:11:42Z"
+   },
+   "publishedAction": {
+    "name": "register",
+    "fullyQualifiedName": "Registrar.register",
+    "datasource": {
+     "name": "UNUSED_DATASOURCE",
+     "pluginId": "js-plugin",
+     "messages": [],
+     "isAutoGenerated": false,
+     "deleted": false,
+     "policyMap": {},
+     "policies": [],
+     "userPermissions": []
+    },
+    "pageId": "Page1",
+    "collectionId": "Page1_Registrar",
+    "actionConfiguration": {
+     "timeoutInMillisecond": 10000.0,
+     "paginationType": "NONE",
+     "encodeParamsToggle": true,
+     "body": "async function () {\n  const req = {\n    studentId: StudentIdInput.text,\n    fullName: NameInput.text,\n    eventId: EventSelect.selectedOptionValue,\n    now: NowInput.text\n  };\n  const before = Registrar.current();\n  const {result, state} = Registrar.decide(before, req);\n  if (state !== before) await storeValue(\"a6_events\", state);\n  await storeValue(\"a6_result\", result);\n  return result;\n}",
+     "selfReferencingDataPaths": [],
+     "jsArguments": []
+    },
+    "runBehaviour": "MANUAL",
+    "dynamicBindingPathList": [
+     {
+      "key": "body"
+     }
+    ],
+    "isValid": true,
+    "invalids": [],
+    "messages": [],
+    "jsonPathKeys": [
+     "async function () {\n  const req = {\n    studentId: StudentIdInput.text,\n    fullName: NameInput.text,\n    eventId: EventSelect.selectedOptionValue,\n    now: NowInput.text\n  };\n  const before = Registrar.current();\n  const {result, state} = Registrar.decide(before, req);\n  if (state !== before) await storeValue(\"a6_events\", state);\n  await storeValue(\"a6_result\", result);\n  return result;\n}"
+    ],
+    "userSetOnLoad": false,
+    "confirmBeforeExecute": false,
+    "policyMap": {},
+    "userPermissions": [],
+    "createdAt": "2026-11-27T06:11:42Z"
+   },
+   "gitSyncId": "6b091eb60bd2f1c8de87124d_25e55fb9-309f-45ff-b1d1-771df8ddbfe3",
+   "id": "Page1_Registrar.register",
+   "deleted": false
+  }
+ ],
+ "actionCollectionList": [
+  {
+   "unpublishedCollection": {
+    "name": "Registrar",
+    "pageId": "Page1",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "actions": [],
+    "archivedActions": [],
+    "body": "export default {\n\t// Fictional sample data — identical to the code-based src/data.js\n\tsample: [\n\t\t{ id: \"E1\", title: \"AI Club Workshop\", capacity: 3, deadline: \"2026-12-05 18:00\", registrations: [{ studentId: \"24B000001\", fullName: \"Sample Student\" }] },\n\t\t{ id: \"E2\", title: \"Career Fair Prep\", capacity: 50, deadline: \"2026-11-27 12:00\", registrations: [] },\n\t\t{ id: \"E3\", title: \"Hackathon Briefing\", capacity: 30, deadline: \"2026-11-20 18:00\", registrations: [] }\n\t],\n\tmessages: {\n\t\tOK: \"You are registered for this event.\",\n\t\tEVENT_FULL: \"Sorry, this event is full. No seats are left.\",\n\t\tDEADLINE_PASSED: \"Sorry, the registration deadline for this event has passed.\",\n\t\tALREADY_REGISTERED: \"This student ID is already registered for this event.\",\n\t\tINVALID_NOW: \"The current date and time must look like \\\"YYYY-MM-DD HH:MM\\\", for example 2026-11-27 11:00.\",\n\t\tUNKNOWN_EVENT: \"This event does not exist. Please choose one of the listed events.\",\n\t\tINVALID_STUDENT_ID: \"The student ID must be two digits, one capital letter and six digits, for example 24B031234.\",\n\t\tINVALID_NAME: \"The full name must be 2 to 40 characters and may contain only letters, spaces, hyphens and apostrophes.\"\n\t},\n\ttext (v) { return v === undefined || v === null ? \"\" : String(v).trim(); },\n\tseatsLeft (e) { return e.capacity - e.registrations.length; },\n\tisValidDateTime (v) {\n\t\tconst m = /^(\\d{4})-(\\d{2})-(\\d{2}) (\\d{2}):(\\d{2})$/.exec(v);\n\t\tif (!m) return false;\n\t\tconst [y, mo, d, h, mi] = m.slice(1).map(Number);\n\t\tif (mo < 1 || mo > 12 || h > 23 || mi > 59) return false;\n\t\tconst dt = new Date(Date.UTC(y, mo - 1, d));\n\t\treturn dt.getUTCFullYear() === y && dt.getUTCMonth() === mo - 1 && dt.getUTCDate() === d;\n\t},\n\t// Same order as the contract: INVALID_NOW, UNKNOWN_EVENT, INVALID_STUDENT_ID, INVALID_NAME\n\tvalidate (req, events) {\n\t\tif (!this.isValidDateTime(this.text(req.now))) return \"INVALID_NOW\";\n\t\tif (!events.some(e => e.id === this.text(req.eventId))) return \"UNKNOWN_EVENT\";\n\t\tif (!/^\\d{2}[A-Z]\\d{6}$/.test(this.text(req.studentId))) return \"INVALID_STUDENT_ID\";\n\t\tconst name = this.text(req.fullName);\n\t\tif (name.length < 2 || name.length > 40 || !/^[\\p{L} '-]+$/u.test(name)) return \"INVALID_NAME\";\n\t\treturn null;\n\t},\n\t// Pure decision: returns { result, state } and never mutates the given state\n\tdecide (state, req) {\n\t\tconst event = state.find(e => e.id === this.text(req.eventId));\n\t\tconst out = (status, code, s = state) => ({ result: { status, reasonCode: code, message: this.messages[code], seatsLeft: event ? this.seatsLeft(event) : null }, state: s });\n\t\tconst bad = this.validate(req, state);\n\t\tif (bad) return out(\"INVALID\", bad);\n\t\tconst id = this.text(req.studentId), name = this.text(req.fullName), now = this.text(req.now);\n\t\tif (now >= event.deadline) return out(\"REJECTED\", \"DEADLINE_PASSED\");\n\t\tif (event.registrations.some(r => r.studentId === id)) return out(\"REJECTED\", \"ALREADY_REGISTERED\");\n\t\tif (this.seatsLeft(event) <= 0) return out(\"REJECTED\", \"EVENT_FULL\");\n\t\tconst updated = { ...event, registrations: [...event.registrations, { studentId: id, fullName: name }] };\n\t\tconst newState = state.map(e => (e.id === event.id ? updated : e));\n\t\treturn { result: { status: \"REGISTERED\", reasonCode: \"OK\", message: this.messages.OK, seatsLeft: this.seatsLeft(updated) }, state: newState };\n\t},\n\tcurrent () { return appsmith.store.a6_events || this.sample; },\n\tasync register () {\n\t\tconst req = { studentId: StudentIdInput.text, fullName: NameInput.text, eventId: EventSelect.selectedOptionValue, now: NowInput.text };\n\t\tconst before = this.current();\n\t\tconst { result, state } = this.decide(before, req);\n\t\tif (state !== before) await storeValue(\"a6_events\", state);\n\t\tawait storeValue(\"a6_result\", result);\n\t\treturn result;\n\t},\n\tasync reset () {\n\t\tawait storeValue(\"a6_events\", JSON.parse(JSON.stringify(this.sample)));\n\t\tawait storeValue(\"a6_result\", { status: \"\", reasonCode: \"\", message: \"Sample data restored.\", seatsLeft: null });\n\t}\n}\n",
+    "variables": [
+     {
+      "name": "sample",
+      "value": "[{\n  id: \"E1\",\n  title: \"AI Club Workshop\",\n  capacity: 3,\n  deadline: \"2026-12-05 18:00\",\n  registrations: [{\n    studentId: \"24B000001\",\n    fullName: \"Sample Student\"\n  }]\n}, {\n  id: \"E2\",\n  title: \"Career Fair Prep\",\n  capacity: 50,\n  deadline: \"2026-11-27 12:00\",\n  registrations: []\n}, {\n  id: \"E3\",\n  title: \"Hackathon Briefing\",\n  capacity: 30,\n  deadline: \"2026-11-20 18:00\",\n  registrations: []\n}]"
+     },
+     {
+      "name": "messages",
+      "value": "{\n  OK: \"You are registered for this event.\",\n  EVENT_FULL: \"Sorry, this event is full. No seats are left.\",\n  DEADLINE_PASSED: \"Sorry, the registration deadline for this event has passed.\",\n  ALREADY_REGISTERED: \"This student ID is already registered for this event.\",\n  INVALID_NOW: \"The current date and time must look like \\\"YYYY-MM-DD HH:MM\\\", for example 2026-11-27 11:00.\",\n  UNKNOWN_EVENT: \"This event does not exist. Please choose one of the listed events.\",\n  INVALID_STUDENT_ID: \"The student ID must be two digits, one capital letter and six digits, for example 24B031234.\",\n  INVALID_NAME: \"The full name must be 2 to 40 characters and may contain only letters, spaces, hyphens and apostrophes.\"\n}"
+     }
+    ],
+    "userPermissions": []
+   },
+   "publishedCollection": {
+    "name": "Registrar",
+    "pageId": "Page1",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "actions": [],
+    "archivedActions": [],
+    "body": "export default {\n\t// Fictional sample data — identical to the code-based src/data.js\n\tsample: [\n\t\t{ id: \"E1\", title: \"AI Club Workshop\", capacity: 3, deadline: \"2026-12-05 18:00\", registrations: [{ studentId: \"24B000001\", fullName: \"Sample Student\" }] },\n\t\t{ id: \"E2\", title: \"Career Fair Prep\", capacity: 50, deadline: \"2026-11-27 12:00\", registrations: [] },\n\t\t{ id: \"E3\", title: \"Hackathon Briefing\", capacity: 30, deadline: \"2026-11-20 18:00\", registrations: [] }\n\t],\n\tmessages: {\n\t\tOK: \"You are registered for this event.\",\n\t\tEVENT_FULL: \"Sorry, this event is full. No seats are left.\",\n\t\tDEADLINE_PASSED: \"Sorry, the registration deadline for this event has passed.\",\n\t\tALREADY_REGISTERED: \"This student ID is already registered for this event.\",\n\t\tINVALID_NOW: \"The current date and time must look like \\\"YYYY-MM-DD HH:MM\\\", for example 2026-11-27 11:00.\",\n\t\tUNKNOWN_EVENT: \"This event does not exist. Please choose one of the listed events.\",\n\t\tINVALID_STUDENT_ID: \"The student ID must be two digits, one capital letter and six digits, for example 24B031234.\",\n\t\tINVALID_NAME: \"The full name must be 2 to 40 characters and may contain only letters, spaces, hyphens and apostrophes.\"\n\t},\n\ttext (v) { return v === undefined || v === null ? \"\" : String(v).trim(); },\n\tseatsLeft (e) { return e.capacity - e.registrations.length; },\n\tisValidDateTime (v) {\n\t\tconst m = /^(\\d{4})-(\\d{2})-(\\d{2}) (\\d{2}):(\\d{2})$/.exec(v);\n\t\tif (!m) return false;\n\t\tconst [y, mo, d, h, mi] = m.slice(1).map(Number);\n\t\tif (mo < 1 || mo > 12 || h > 23 || mi > 59) return false;\n\t\tconst dt = new Date(Date.UTC(y, mo - 1, d));\n\t\treturn dt.getUTCFullYear() === y && dt.getUTCMonth() === mo - 1 && dt.getUTCDate() === d;\n\t},\n\t// Same order as the contract: INVALID_NOW, UNKNOWN_EVENT, INVALID_STUDENT_ID, INVALID_NAME\n\tvalidate (req, events) {\n\t\tif (!this.isValidDateTime(this.text(req.now))) return \"INVALID_NOW\";\n\t\tif (!events.some(e => e.id === this.text(req.eventId))) return \"UNKNOWN_EVENT\";\n\t\tif (!/^\\d{2}[A-Z]\\d{6}$/.test(this.text(req.studentId))) return \"INVALID_STUDENT_ID\";\n\t\tconst name = this.text(req.fullName);\n\t\tif (name.length < 2 || name.length > 40 || !/^[\\p{L} '-]+$/u.test(name)) return \"INVALID_NAME\";\n\t\treturn null;\n\t},\n\t// Pure decision: returns { result, state } and never mutates the given state\n\tdecide (state, req) {\n\t\tconst event = state.find(e => e.id === this.text(req.eventId));\n\t\tconst out = (status, code, s = state) => ({ result: { status, reasonCode: code, message: this.messages[code], seatsLeft: event ? this.seatsLeft(event) : null }, state: s });\n\t\tconst bad = this.validate(req, state);\n\t\tif (bad) return out(\"INVALID\", bad);\n\t\tconst id = this.text(req.studentId), name = this.text(req.fullName), now = this.text(req.now);\n\t\tif (now >= event.deadline) return out(\"REJECTED\", \"DEADLINE_PASSED\");\n\t\tif (event.registrations.some(r => r.studentId === id)) return out(\"REJECTED\", \"ALREADY_REGISTERED\");\n\t\tif (this.seatsLeft(event) <= 0) return out(\"REJECTED\", \"EVENT_FULL\");\n\t\tconst updated = { ...event, registrations: [...event.registrations, { studentId: id, fullName: name }] };\n\t\tconst newState = state.map(e => (e.id === event.id ? updated : e));\n\t\treturn { result: { status: \"REGISTERED\", reasonCode: \"OK\", message: this.messages.OK, seatsLeft: this.seatsLeft(updated) }, state: newState };\n\t},\n\tcurrent () { return appsmith.store.a6_events || this.sample; },\n\tasync register () {\n\t\tconst req = { studentId: StudentIdInput.text, fullName: NameInput.text, eventId: EventSelect.selectedOptionValue, now: NowInput.text };\n\t\tconst before = this.current();\n\t\tconst { result, state } = this.decide(before, req);\n\t\tif (state !== before) await storeValue(\"a6_events\", state);\n\t\tawait storeValue(\"a6_result\", result);\n\t\treturn result;\n\t},\n\tasync reset () {\n\t\tawait storeValue(\"a6_events\", JSON.parse(JSON.stringify(this.sample)));\n\t\tawait storeValue(\"a6_result\", { status: \"\", reasonCode: \"\", message: \"Sample data restored.\", seatsLeft: null });\n\t}\n}\n",
+    "variables": [
+     {
+      "name": "sample",
+      "value": "[{\n  id: \"E1\",\n  title: \"AI Club Workshop\",\n  capacity: 3,\n  deadline: \"2026-12-05 18:00\",\n  registrations: [{\n    studentId: \"24B000001\",\n    fullName: \"Sample Student\"\n  }]\n}, {\n  id: \"E2\",\n  title: \"Career Fair Prep\",\n  capacity: 50,\n  deadline: \"2026-11-27 12:00\",\n  registrations: []\n}, {\n  id: \"E3\",\n  title: \"Hackathon Briefing\",\n  capacity: 30,\n  deadline: \"2026-11-20 18:00\",\n  registrations: []\n}]"
+     },
+     {
+      "name": "messages",
+      "value": "{\n  OK: \"You are registered for this event.\",\n  EVENT_FULL: \"Sorry, this event is full. No seats are left.\",\n  DEADLINE_PASSED: \"Sorry, the registration deadline for this event has passed.\",\n  ALREADY_REGISTERED: \"This student ID is already registered for this event.\",\n  INVALID_NOW: \"The current date and time must look like \\\"YYYY-MM-DD HH:MM\\\", for example 2026-11-27 11:00.\",\n  UNKNOWN_EVENT: \"This event does not exist. Please choose one of the listed events.\",\n  INVALID_STUDENT_ID: \"The student ID must be two digits, one capital letter and six digits, for example 24B031234.\",\n  INVALID_NAME: \"The full name must be 2 to 40 characters and may contain only letters, spaces, hyphens and apostrophes.\"\n}"
+     }
+    ],
+    "userPermissions": []
+   },
+   "gitSyncId": "6b091eb60bd2f1c8de87124d_1779be3b-2e26-463c-a348-58507ec6c2d4",
+   "id": "Page1_Registrar",
+   "deleted": false
+  }
+ ],
+ "editModeTheme": {
+  "name": "Default-New",
+  "displayName": "Modern",
+  "isSystemTheme": true,
+  "deleted": false
+ },
+ "publishedTheme": {
+  "name": "Default-New",
+  "displayName": "Modern",
+  "isSystemTheme": true,
+  "deleted": false
+ }
+}
