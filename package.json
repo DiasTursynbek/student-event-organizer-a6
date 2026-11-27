@@ -1,0 +1,12 @@
+{
+  "name": "student-event-organizer",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Student Event Organizer — Assignment #06 code-based solution (no dependencies)",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node scripts/serve.js 8080",
+    "test": "node --test tests/"
+  }
+}
