@@ -135,3 +135,31 @@ test("names with other alphabets, hyphen and apostrophe are accepted", () => {
     check(register(resetState(), req("24B000111", name, "E2")).result, "REGISTERED", "OK");
   }
 });
+
+test("F3 regression: punctuation-only names", () => {
+  for (const name of ["--", "''", "- -"]) {
+    const { result, state } = register(resetState(), req("24B000112", name, "E2"));
+    check(result, "INVALID", "INVALID_NAME");
+    assert.equal(event(state, "E2").registrations.length, 0);
+  }
+  check(register(resetState(), req("24B000112", "Anne-Marie O'Neil", "E2")).result, "REGISTERED", "OK");
+});
+
+// E1 has capacity 3 and one sample registration; two more register calls fill it.
+function fullE1State() {
+  let state = resetState();
+  state = register(state, req("24B000101", "Aruzhan Bekova", "E1")).state;
+  state = register(state, req("24B000102", "Timur Seitkali", "E1")).state;
+  assert.equal(seatsLeft(event(state, "E1")), 0);
+  return state;
+}
+
+test("F5 order: already registered on a full event -> ALREADY_REGISTERED", () => {
+  const { result } = register(fullE1State(), req("24B000001", "Sample Student", "E1"));
+  check(result, "REJECTED", "ALREADY_REGISTERED");
+});
+
+test("F5 order: after the deadline on a full event -> DEADLINE_PASSED", () => {
+  const { result } = register(fullE1State(), req("24B000103", "Dana Omarova", "E1", "2026-12-05 18:00"));
+  check(result, "REJECTED", "DEADLINE_PASSED");
+});

@@ -11,6 +11,7 @@ export const MESSAGES = {
 const DATE_TIME = /^(\d{4})-(\d{2})-(\d{2}) (\d{2}):(\d{2})$/;
 const STUDENT_ID = /^\d{2}[A-Z]\d{6}$/;
 const NAME = /^[\p{L} '-]+$/u;
+const HAS_LETTER = /\p{L}/u;
 
 function text(value) {
   return value === undefined || value === null ? "" : String(value).trim();
@@ -38,6 +39,6 @@ export function validateRequest({ studentId, fullName, eventId, now } = {}, even
   if (!events.some((e) => e.id === id)) return invalid("UNKNOWN_EVENT");
   if (!STUDENT_ID.test(text(studentId))) return invalid("INVALID_STUDENT_ID");
   const name = text(fullName);
-  if (name.length < 2 || name.length > 40 || !NAME.test(name)) return invalid("INVALID_NAME");
+  if (name.length < 2 || name.length > 40 || !NAME.test(name) || !HAS_LETTER.test(name)) return invalid("INVALID_NAME");
   return null;
 }

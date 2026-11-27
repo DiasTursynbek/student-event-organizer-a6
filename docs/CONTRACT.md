@@ -16,7 +16,7 @@ Simulated clock: "Now" is an input (default 2026-11-27 11:00) so tests are repea
 
 ## Inputs
 - studentId: text, format two digits + one capital letter + six digits (e.g. 24B031234)
-- fullName: text, 2–40 characters, letters (any alphabet), spaces, hyphen or apostrophe only
+- fullName: text, 2–40 characters, letters (any alphabet), spaces, hyphen or apostrophe only, and at least one letter
 - eventId: one of E1, E2, E3
 - now: date-time "YYYY-MM-DD HH:MM"
 
