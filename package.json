@@ -7,6 +7,6 @@
   "engines": { "node": ">=20" },
   "scripts": {
     "start": "node scripts/serve.js 8080",
-    "test": "node --test tests/"
+    "test": "node --test tests/*.test.js"
   }
 }
